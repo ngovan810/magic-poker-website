@@ -1555,7 +1555,7 @@ function words(){const r=wd.getBoundingClientRect();const p=Math.min(1,Math.max(
   if(d>(MODE==='E'?46:MODE==='D'?70:MODE==='F'?22:16)){lx=px;ly=py;
    if(MODE==='C')for(let i=0;i<2;i++)add({x:px+(Math.random()-.5)*10,y:py+(Math.random()-.5)*10,vx:(Math.random()-.5)*.8,vy:.2+Math.random()*.6,gr:.015,s:3+Math.random()*6,d:.022,o:.9});
    /* F: the dense drifting trail of C, drawn with the card suits of E */
-   if(MODE==='F')for(let i=0;i<2;i++){add({x:px+(Math.random()-.5)*12,y:py+(Math.random()-.5)*12,vx:(Math.random()-.5)*.8,vy:.2+Math.random()*.6,gr:.015,t:S[si%4],s:15+Math.random()*12,d:.022,o:.95,a:(Math.random()-.5)*.9,va:(Math.random()-.5)*.04,c:(document.documentElement.dataset.theme==='light'?LC:COL)[Math.random()*4|0]});si++;}
+   if(MODE==='F')for(let i=0;i<2;i++){add({x:px+(Math.random()-.5)*12,y:py+(Math.random()-.5)*12,vx:(Math.random()-.5)*.8,vy:.2+Math.random()*.6,gr:.015,t:S[si%4],s:10+Math.random()*6,d:.046,o:.95,a:(Math.random()-.5)*.9,va:(Math.random()-.5)*.04,c:(document.documentElement.dataset.theme==='light'?LC:COL)[Math.random()*4|0]});si++;}
    if(MODE==='E'){add({x:px,y:py+6,vy:.3,gr:.03,t:S[si%4],c:si%2?'#E07BFF':'#fff',s:22,d:.02,o:.75,va:.03});si++;}}
   if(ring){if(!ring.classList.contains('on')){rx=px;ry=py;ring.classList.add('on');}const L=T.closest('.gsx-stage')?'Drag':T.closest('.gp:not(.soon2),.hcard3')?'View':'';ring.classList.toggle('lab',!!L);ring.textContent=L;ring.classList.toggle('hot',!L&&!!T.closest('a,button,.cell'));if(!rq)rq=requestAnimationFrame(rl);}
   const s=T.closest(SPOT);if(s){const b=s.getBoundingClientRect(),x=(px-b.left)/b.width,y=(py-b.top)/b.height;s.style.setProperty('--mx',(x*100).toFixed(1)+'%');s.style.setProperty('--my',(y*100).toFixed(1)+'%');
