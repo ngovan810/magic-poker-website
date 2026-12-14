@@ -3,7 +3,7 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Magic Poker · V3</title>
+<title>Magic Poker | Every Hand Is Magic (V4 option F)</title>
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800;900&display=swap" rel="stylesheet">
@@ -954,6 +954,134 @@ body.measure .sin{transform:none!important;opacity:1!important}
 /* V3: Who we are star 20% smaller */
 .core .st{width:37px;height:37px}.core .st.s2{width:88px;height:88px}.core .ring{width:32px;height:32px}
 .core .flare{width:min(336px,56vw)}.core .flare.v{height:136px}
+/* ===== V4: clean information layer (ref: 5ggames.com) ===== */
+.head.c{text-align:center}.head.c .lead{margin-left:auto;margin-right:auto}
+.sec .head .lead{max-width:60ch}
+.cells{display:grid;grid-template-columns:repeat(var(--c,4),minmax(0,1fr));gap:14px;text-align:left}
+.cell{position:relative;overflow:hidden;border-radius:20px;padding:24px;background:linear-gradient(155deg,rgba(139,91,255,.16),rgba(255,255,255,.035) 62%);border:1px solid var(--line);min-height:var(--mh,168px);display:flex;flex-direction:column;justify-content:flex-end}
+.cell b{font-size:18px;font-weight:800;line-height:1.25;position:relative}
+.cell span{font-size:14.5px;line-height:1.5;color:var(--mute);margin-top:8px;position:relative}
+.cell .su{position:absolute;right:14px;top:2px;font:400 76px/1 "Apple Symbols","Segoe UI Symbol",serif;color:var(--vl);opacity:.17}
+.cell .tg{align-self:flex-start;margin:0 0 auto;font-size:12px;font-weight:700;color:var(--gold);border:1px solid rgba(245,184,46,.45);border-radius:99px;padding:2px 10px}
+.cell .ok{color:#7CFFB2;border-color:rgba(124,255,178,.4)}
+.hfacts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px;margin-top:34px;max-width:600px}
+.hfacts div{border-top:1px solid rgba(236,230,255,.28);padding-top:12px}.hfacts b{display:block;font-size:15px}.hfacts span{display:block;font-size:13px;line-height:1.45;color:#d3c6e0;margin-top:3px}
+.split{display:grid;grid-template-columns:minmax(0,.9fr) minmax(0,1.1fr);gap:14px}
+.art{position:relative;border-radius:20px;overflow:hidden;background-size:cover;background-position:center;min-height:380px}
+.art img.ch{position:absolute;left:50%;bottom:-4%;height:104%;width:auto;max-width:none;translate:-50% 0}
+.duo{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}
+.duo .pn{position:relative;overflow:hidden;border-radius:24px;min-height:400px;padding:34px;display:flex;flex-direction:column;justify-content:flex-end;background-size:cover;background-position:center;color:#fff;isolation:isolate}
+.duo .pn::after{content:"";position:absolute;inset:0;z-index:-1;background:linear-gradient(0deg,rgba(16,0,22,.95) 12%,rgba(16,0,22,.62) 58%,rgba(16,0,22,.15))}
+.duo .pn img{position:absolute;z-index:-2;right:-4%;top:0;height:92%;width:auto;max-width:none}
+.duo small{font-size:14px;font-weight:700;color:#FFD27A}.duo h3{font-size:clamp(22px,2.2vw,32px);line-height:1.12;margin:8px 0 10px}.duo p{color:#ddd0e8;font-size:15.5px;max-width:44ch}
+.eq{display:grid;grid-template-columns:1fr auto 1fr auto 1fr auto 1fr auto 1.25fr;align-items:center;gap:12px;margin-top:14px;border:1px solid var(--line);border-radius:20px;padding:24px;background:rgba(255,255,255,.035);text-align:center}
+.eq b{display:block;font-size:clamp(16px,1.5vw,21px);font-weight:800;line-height:1.2}.eq span{display:block;font-size:13px;color:var(--mute);margin-top:5px}.eq i{font-style:normal;font-weight:800;font-size:22px;color:var(--vl)}.eq .tot b{color:var(--gold)}
+.fine{font-size:13.5px;color:var(--mute);margin-top:16px}.ctr .fine,.head.c~.fine{text-align:center}
+.mets{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:14px;text-align:left}
+.met{border-radius:20px;border:1px solid var(--line);padding:24px;background:rgba(255,255,255,.035)}
+.met b{display:block;font-weight:900;font-size:clamp(30px,3vw,44px);line-height:1;color:var(--mist)}.met b.t{color:transparent;-webkit-text-stroke:1.2px var(--mute);opacity:.75}
+.met strong{display:block;margin-top:14px;font-size:15px}.met span{display:block;font-size:13.5px;color:var(--mute);margin-top:4px;line-height:1.45}
+.lines{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));column-gap:36px;margin-top:40px}
+.lines div{border-top:1px solid var(--line);padding:15px 0 17px}.lines b{display:block;font-size:15.5px}.lines span{display:block;font-size:14px;line-height:1.45;color:var(--mute);margin-top:2px}
+.who .cells .cell{background:rgba(22,4,30,.72)}
+.who .cells{margin-top:clamp(40px,5vw,70px)}
+.sec.tight{min-height:0}
+[data-theme=light] :is(.met,.eq),[data-theme=light] .sec:not(.cosmos) .cell{background:var(--lcard);box-shadow:var(--lshadow)}
+[data-theme=light] .cell .tg{color:#8a5700;border-color:rgba(138,87,0,.4)}[data-theme=light] .cell .tg.ok{color:#0b7a45;border-color:rgba(11,122,69,.4)}
+[data-theme=light] .cosmos .cell .tg{color:var(--gold)}[data-theme=light] .eq .tot b{color:#8a5700}
+@media(max-width:980px){.cells,.mets{grid-template-columns:repeat(2,minmax(0,1fr))}.split{grid-template-columns:minmax(0,1fr)}.eq{grid-template-columns:minmax(0,1fr);gap:6px}.lines{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:640px){.cells,.duo,.lines{grid-template-columns:minmax(0,1fr)}.cell{min-height:0;padding:20px}.cell .tg{margin-bottom:14px}.duo .pn{min-height:340px;padding:24px}.met{padding:18px}.hfacts{gap:12px}.hfacts span{display:none}.hfacts b{font-size:13px}.art{min-height:300px}}
+.plogos{grid-template-columns:repeat(5,minmax(0,1fr))}
+@media(max-width:980px){.plogos{grid-template-columns:repeat(3,minmax(0,1fr))}}@media(max-width:640px){.plogos{grid-template-columns:repeat(2,minmax(0,1fr))}}
+.hero .lead{max-width:44ch}
+.who .big{max-width:30ch}
+#company .band.full{height:min(640px,74svh);min-height:0}
+#company>.wrap{margin-top:24px!important}
+#company .band.full{margin-bottom:0;padding-top:clamp(96px,11vh,120px)}
+#company .band.full>.wrap{max-width:1240px;width:100%;text-align:center}#company .band.full .lead{margin-inline:auto}
+#company .band.full .cast{height:54%}
+@media(max-width:640px){.who .cw2{opacity:.22}.trustbadge{position:static!important;align-self:flex-start;margin-bottom:12px}}
+/* gradients run under the border, so button and card edges are not cut by a repeated strip */
+.btn.btn,.cell.cell,.dash.dash,.solc.solc{background-origin:border-box}
+.b-main.b-main::after{inset:-2px}
+/* ===== juice, shared by C, D and E ===== */
+#mpfx{position:fixed;inset:0;width:100vw;height:100vh;z-index:60;pointer-events:none}
+.cell,.spot{--mx:50%;--my:50%}
+.cells.rv{opacity:1;transform:none}
+.cells .cell{opacity:0;translate:0 46px;rotate:2.5deg;transition:opacity .7s,translate .9s cubic-bezier(.16,1,.3,1),rotate .9s cubic-bezier(.16,1,.3,1),transform .5s cubic-bezier(.16,1,.3,1),border-color .4s,box-shadow .5s;transition-delay:calc(var(--i,0)*90ms),calc(var(--i,0)*90ms),calc(var(--i,0)*90ms),0s,0s,0s}
+.cells.in .cell{opacity:1;translate:0 0;rotate:0deg}
+.cells .cell:nth-child(2){--i:1}.cells .cell:nth-child(3){--i:2}.cells .cell:nth-child(4){--i:3}.cells .cell:nth-child(5){--i:4}.cells .cell:nth-child(6){--i:5}
+.cell::before,.spot::before{content:"";position:absolute;inset:0;border-radius:inherit;background:radial-gradient(340px circle at var(--mx) var(--my),rgba(212,59,255,.26),transparent 70%);opacity:0;transition:opacity .4s;pointer-events:none}
+.cell::after,.spot::after{content:"";position:absolute;inset:0;border-radius:inherit;padding:1.5px;background:radial-gradient(240px circle at var(--mx) var(--my),#fff,#E07BFF 35%,transparent 72%);-webkit-mask:linear-gradient(#000 0 0) content-box,linear-gradient(#000 0 0);-webkit-mask-composite:xor;mask-composite:exclude;opacity:0;transition:opacity .4s;pointer-events:none;z-index:3}
+@media(hover:hover){.cell:hover::before,.cell:hover::after,.spot:hover::before,.spot:hover::after{opacity:1}
+.cell:hover{box-shadow:0 24px 60px rgba(0,0,0,.4),0 0 50px rgba(139,59,255,.18)}
+.cell:hover .su{opacity:.55;transform:scale(1.18) rotate(-10deg);color:#E07BFF}}
+.cell .su{transition:opacity .5s,transform .7s cubic-bezier(.2,1.5,.4,1),color .4s}
+.btn{transition:transform .3s,translate .5s cubic-bezier(.16,1,.3,1),box-shadow .3s,background .3s}
+.lines div{position:relative}.lines div::before{content:"";position:absolute;left:0;top:-1px;width:100%;height:1px;background:linear-gradient(90deg,#8B3BFF,#E07BFF);transform:scaleX(0);transform-origin:left;transition:transform .7s cubic-bezier(.16,1,.3,1)}
+.lines div:hover::before{transform:none}.lines b{transition:translate .5s cubic-bezier(.16,1,.3,1)}.lines div:hover b{translate:6px 0}
+.eq>div{transition:scale .5s cubic-bezier(.2,1.5,.4,1)}.eq>div:hover{scale:1.08}
+.lt{display:inline-block;transition:transform .45s cubic-bezier(.2,1.4,.4,1);will-change:transform}.wd{display:inline-block;white-space:nowrap}
+.smp{display:inline-block;font-size:12.5px;font-weight:700;color:var(--gold);border:1px solid rgba(245,184,46,.5);border-radius:99px;padding:3px 12px;margin-top:16px}
+[data-theme=light] .smp{color:#8a5700}
+.sr{position:absolute;width:1px;height:1px;overflow:hidden;clip-path:inset(50%)}
+/* one cast instead of three */
+#company{padding-top:clamp(110px,12vw,170px);background:none}
+.grp{position:relative;width:min(820px,100%);aspect-ratio:16/10;margin:0 auto;-webkit-mask:linear-gradient(#000 84%,transparent 99%);mask:linear-gradient(#000 84%,transparent 99%)}
+.grp img{position:absolute;max-width:none;height:auto;transition:translate .6s cubic-bezier(.16,1,.3,1);filter:drop-shadow(0 18px 24px rgba(10,0,16,.55))}
+.grp .m{width:62%;left:19%;top:0;translate:calc(var(--px,0)*-12px) calc(var(--py,0)*-8px)}
+.grp .l{width:47%;left:3%;bottom:0;translate:calc(var(--px,0)*22px) calc(var(--py,0)*10px)}
+.grp .r{width:52%;right:0;bottom:0;translate:calc(var(--px,0)*26px) calc(var(--py,0)*10px)}
+@media(prefers-reduced-motion:reduce){.cells .cell{opacity:1!important;translate:none!important;rotate:none!important}#mpfx{display:none}}
+#why,#results,#company{padding-top:clamp(90px,8.4vw,124px);padding-bottom:clamp(80px,7.4vw,108px)}#why .head,#results .head{margin-bottom:38px}
+/* ===== E: everything is a card ===== */
+#about .cells{--mh:0;gap:8px}#about .cell{padding:0 0 22px;justify-content:flex-start;background:rgba(22,4,30,.82)}#about .cell b{margin:18px 20px 0}#about .cell>span{margin:6px 20px 0}
+.pan{position:relative;overflow:hidden;height:230px;border-radius:19px 19px 0 0;background:radial-gradient(circle at 50% 30%,var(--pc),#1b0728 80%);filter:grayscale(.9) brightness(.6);transition:filter .7s}.pan img{position:absolute;max-width:none;transition:scale .8s cubic-bezier(.16,1,.3,1)}.cell:hover .pan img,.pan.wk img{scale:1.05}
+#about .cell:hover .pan,.cells.in .pan.wk{filter:none}
+/* why: magic cards */
+.mg{display:grid;grid-template-columns:repeat(3,minmax(0,300px));justify-content:center;gap:26px;perspective:1600px}
+.mgc{position:relative;height:400px;appearance:none;background:none;border:0;padding:0;font:inherit;color:inherit;cursor:pointer;transform:rotateX(var(--rx,0deg)) rotateY(var(--ry,0deg));transform-style:preserve-3d;transition:transform .5s cubic-bezier(.16,1,.3,1)}
+.mgc .fl{position:absolute;inset:0;transform-style:preserve-3d;transform:rotateY(180deg);transition:transform 1.1s cubic-bezier(.2,1.2,.35,1)}.mgc.up .fl{transform:none}
+.mgc .fc,.mgc .bk{position:absolute;inset:0;border-radius:24px;overflow:hidden;backface-visibility:hidden;-webkit-backface-visibility:hidden;text-align:left}
+.mgc .fc{background:linear-gradient(170deg,#fffdf8,#efe4ff);color:#1E0A2A;padding:26px;display:flex;flex-direction:column;justify-content:flex-end;box-shadow:0 30px 60px rgba(0,0,0,.45)}
+.mgc .fc>i{position:absolute;left:22px;top:18px;font:900 26px/1 Montserrat,"Apple Symbols";text-align:center}.mgc .fc>i em{font-style:normal;display:block;font-size:24px}
+.mgc .fc>img{position:absolute;left:58px;top:26px;height:206px;width:auto;max-width:none;transition:translate .7s cubic-bezier(.16,1,.3,1),scale .7s cubic-bezier(.2,1.4,.4,1)}.mgc:hover .fc>img{scale:1.08;translate:-8px -6px}
+.mgc .fc b{font-size:25px;font-weight:900;position:relative}.mgc .fc span{font-size:15px;line-height:1.5;color:#54405f;margin-top:6px;position:relative}
+.mgc .fc::after{content:"";position:absolute;inset:0;background:linear-gradient(115deg,transparent 30%,rgba(255,0,200,.22) 42%,rgba(0,220,255,.22) 52%,transparent 66%);background-size:260% 260%;background-position:var(--mx,0%) var(--my,0%);opacity:0;transition:opacity .4s;mix-blend-mode:multiply}.mgc:hover .fc::after{opacity:1}
+.mgc .bk{transform:rotateY(180deg);border:5px solid #fff;background:radial-gradient(circle,#7b5bff,#3D15EA 70%);display:grid;place-items:center}.mgc .bk::before{content:"";position:absolute;inset:12px;border:2px solid rgba(255,255,255,.4);border-radius:14px;background:repeating-linear-gradient(45deg,rgba(255,255,255,.07) 0 9px,transparent 9px 18px)}.mgc .bk::after{content:"";width:96px;height:96px;background:#fff;-webkit-mask:var(--star) center/contain no-repeat;mask:var(--star) center/contain no-repeat;animation:tw 3s ease-in-out infinite}
+/* results: a royal flush */
+.hand{display:flex;justify-content:center;height:430px;padding-top:34px}
+.hc{position:relative;flex:none;width:226px;height:326px;margin:0 -14px;border-radius:20px;background:linear-gradient(170deg,#fff,#f1e8ff);color:#1E0A2A;box-shadow:0 22px 50px rgba(0,0,0,.42),0 0 0 1px rgba(30,10,42,.08);transform-origin:50% 130%;transform:translate(0,320px) rotate(0deg) scale(.7);opacity:0;transition:transform 1s cubic-bezier(.2,1.15,.35,1) calc(var(--j)*120ms),opacity .4s calc(var(--j)*120ms);display:flex;flex-direction:column;align-items:center;justify-content:center;text-align:center;padding:0 20px}
+.hand.in .hc{opacity:1;transform:rotate(calc((var(--j) - 2)*6.5deg))}.hand.done .hc{transition-delay:0s;transition-duration:.55s}
+.hand.in.done .hc:hover{transform:rotate(calc((var(--j) - 2)*3deg)) translateY(-44px) scale(1.1);z-index:5;box-shadow:0 40px 70px rgba(0,0,0,.5),0 0 60px rgba(212,59,255,.5)}
+.hc .rk{position:absolute;left:15px;top:13px;font:900 25px/1 Montserrat,sans-serif;text-align:center}.hc .rk em{display:block;font:400 25px/1 "Apple Symbols","Segoe UI Symbol",serif}.hc .rk+.rk{left:auto;top:auto;right:15px;bottom:13px;rotate:180deg}
+.hc .n{font-weight:900;font-size:43px;letter-spacing:-.04em;line-height:1;background:linear-gradient(100deg,#3D15EA,#D43BFF);-webkit-background-clip:text;background-clip:text;color:transparent;padding:0 4px;font-variant-numeric:tabular-nums}.hc strong{font-size:15.5px;margin-top:12px;line-height:1.25}.hc small{font-size:13.5px;color:#66536f;margin-top:4px;line-height:1.35}
+/* vision: the portal */
+.port{position:relative;width:min(600px,92%);margin:0 auto}.port::before{content:"";position:absolute;left:50%;top:0;height:94%;aspect-ratio:1;translate:-50% 0;border-radius:50%;background:radial-gradient(circle at 50% 35%,#5b2bd6,#2a0b50 62%,#16001C);box-shadow:0 0 0 2px rgba(224,123,255,.6),0 0 90px rgba(139,59,255,.6),inset 0 0 70px rgba(212,59,255,.4)}
+.port::after{content:"";position:absolute;left:50%;top:-5%;height:104%;aspect-ratio:1;translate:-50% 0;border-radius:50%;border:1px dashed rgba(236,230,255,.35);animation:orb 50s linear infinite}@keyframes orb{to{rotate:360deg}}
+.port .grp{z-index:1;padding:0}
+.pw{display:flex;justify-content:center;gap:clamp(20px,5vw,70px);margin-top:26px}.pw button{appearance:none;background:none;border:0;cursor:pointer;font:900 clamp(22px,2.9vw,40px)/1.1 Montserrat,sans-serif;letter-spacing:-.02em;color:var(--mute);opacity:.55;transition:opacity .4s,color .4s,translate .5s cubic-bezier(.2,1.5,.4,1);padding:8px 0}.pw button.on{opacity:1;color:var(--mist);translate:0 -3px}
+.pwt{display:grid;text-align:center;margin-top:6px}.pwt span{grid-area:1/1;opacity:0;transform:translateY(8px);transition:opacity .35s,transform .5s;color:var(--mute);font-size:17px}.pwt span.on{opacity:1;transform:none}
+#company .head{margin-bottom:36px}
+@media(max-width:1180px){.hc{width:190px;height:290px;margin:0 -16px}.hc .n{font-size:35px}}
+@media(max-width:980px){.hand{height:auto;display:grid;grid-template-columns:repeat(6,1fr);gap:12px;padding:0}.hc{width:auto;height:230px;margin:0;grid-column:span 2}.hc:nth-child(n+4){grid-column:span 3}.hand.in .hc{transform:none}.mg{gap:12px}.mgc{height:380px}}
+@media(max-width:640px){.mg{grid-template-columns:minmax(0,320px)}.mgc{height:340px}.mgc .fc>img{height:170px}.hc,.hc:nth-child(n+4){grid-column:span 3;height:200px;padding:0 10px}.hc:nth-child(5){grid-column:span 6}.hc .n{font-size:31px}.hc .rk{font-size:18px;left:11px;top:10px}.hc .rk em{font-size:18px}.hc .rk+.rk{right:11px;bottom:10px}.pw{gap:18px}}
+[data-theme=light] .grp img{filter:none}
+.mgc .fc b{font-size:20px;letter-spacing:-.02em}.mgc .fc>img{height:196px}
+.hand.in.done .hc:hover{transform:rotate(calc((var(--j) - 2)*3deg)) translateY(-22px) scale(1.07)}
+@media(min-width:641px) and (max-width:980px){.mgc .fc>img{height:150px;left:50px}}
+@media(max-width:640px){.mgc .fc>img{height:165px}}
+/* results: the machine */
+.mach{position:relative;border-radius:34px;padding:22px;background:linear-gradient(160deg,#F5B82E,#8a4a00 22%,#5b1c86 50%,#8a4a00 80%,#F5B82E);box-shadow:0 40px 90px rgba(0,0,0,.5),0 0 90px rgba(139,59,255,.3)}
+.mach .in2{border-radius:20px;background:#12001a;padding:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:12px;color:#fff}
+.reel{position:relative;border-radius:14px;padding:34px 14px 24px;background:linear-gradient(#0a0010,#2c1040 22%,#3a1652 50%,#2c1040 78%,#0a0010);text-align:center;overflow:hidden}
+.reel .dg{display:flex;justify-content:center;font-weight:900;font-size:clamp(34px,5.4vw,80px);line-height:1;height:1em;overflow:hidden;font-variant-numeric:tabular-nums;letter-spacing:-.03em;color:#FFE6A0}
+.reel .dg i{font-style:normal;display:block}.reel .dg .c{display:block;transition:transform var(--t,1.6s) cubic-bezier(.12,.9,.2,1.02)}.reel .dg .c u{display:block;height:1em;text-decoration:none}
+.reel strong{display:block;margin-top:18px;font-size:16px}.reel small{display:block;font-size:13.5px;color:#b8a9c6;margin-top:2px}
+.mach.win::after{content:"";position:absolute;inset:0;border-radius:34px;box-shadow:0 0 0 3px #FFE6A0,0 0 80px #F5B82E;animation:wn 1.1s ease-out forwards;pointer-events:none}@keyframes wn{from{opacity:1}to{opacity:0}}
+.mrow{display:flex;align-items:center;justify-content:center;gap:20px;margin-top:28px;flex-wrap:wrap}.mrow p{color:var(--mute);font-size:15px}.mrow p b{color:var(--mist)}
+.spin{min-width:170px;color:#2a0b00;background:linear-gradient(#FFE08A,#F5B82E 55%,#c98200);box-shadow:0 6px 0 #7d4c00,0 16px 34px rgba(245,184,46,.3)}.spin:hover{box-shadow:0 6px 0 #7d4c00,0 16px 44px rgba(245,184,46,.5)}.spin:active{transform:translateY(5px)!important;box-shadow:0 1px 0 #7d4c00}
+@media(max-width:640px){.mach{padding:12px;border-radius:24px}.mach .in2{grid-template-columns:1fr}.reel{padding:18px 10px 14px}.reel .dg{font-size:46px}.reel strong{margin-top:8px}}
 </style>
 <script>try{if(localStorage.getItem('mpTheme')==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
@@ -962,14 +1090,12 @@ body.measure .sin{transform:none!important;opacity:1!important}
 <div id="intro" aria-hidden="true"><div class="il" id="introLogo"></div></div>
 <nav class="top" aria-label="Main"><div class="in">
   <a href="#/" class="brand" aria-label="Magic Poker home"><svg xmlns="http://www.w3.org/2000/svg" class="mp4s mp4s--static" viewBox="0 0 1023 266" role="img" aria-label="Magic Poker"><g class="sym"><g class="suit club" fill="#fff"><circle cx="213" cy="44" r="40"/><circle cx="172" cy="100" r="40"/><circle cx="254" cy="100" r="40"/><circle cx="213" cy="92" r="24"/><path d="M213 84C218 122 226 150 242 170L184 170C200 150 208 122 213 84Z"/></g><path class="suit diamond" fill="#4340FF" d="M213 0C238 34 260 60 284 85C260 110 238 136 213 170C188 136 166 110 142 85C166 60 188 34 213 0Z"/><path class="suit heart" fill="#fff" d="M213 168C178 134 128 104 128 60C128 28 150 6 180 6C196 6 207 16 213 30C219 16 230 6 246 6C276 6 298 28 298 60C298 104 248 134 213 168Z"/><path class="m" fill="#fff" fill-rule="evenodd" clip-rule="evenodd" d="M203.733 132.179C205.012 133.019 206.395 133.695 207.868 134.178C207.28 137.671 206.611 141.394 205.867 145.102L143.755 191.743L76.6898 141.387V266L0 208.717V0H13.2019L76.6898 47.6739L111.483 73.796L209.765 0H213C198.087 29.1245 184.588 49.3683 158.772 69.9613C118.437 102.133 140.81 144.121 172.331 146.15C186.849 147.079 197.135 139.662 203.733 132.179Z"/><path class="p" fill="#4340FF" fill-rule="evenodd" clip-rule="evenodd" d="M322.931 0H213V0.624256C227.734 29.4069 241.185 49.502 266.731 69.9464C306.943 102.118 284.638 144.107 253.22 146.135C238.827 147.057 228.609 139.737 222.032 132.298C220.719 133.13 219.303 133.799 217.805 134.26C218.925 140.97 220.363 148.543 222.032 155.135C222.232 155.93 222.328 156.725 222.328 157.506C222.328 162.567 218.287 166.959 213 167.13V266L289.458 208.717V188.548H322.931C348.906 188.548 372.42 177.995 389.445 160.939C406.47 143.876 417 120.311 417 94.2775C417 42.2116 374.882 0 322.931 0ZM354.245 95.5112C354.245 112.879 340.193 126.962 322.864 126.962H292.098V62.3587H322.864C340.193 62.3587 354.245 76.4342 354.245 93.8093V95.5112Z"/><path class="spade" fill="#4340FF" d="M213 0C232 34 296 62 296 106C296 132 276 148 254 148C238 148 226 140 220 132C222 148 228 160 238 170L188 170C198 160 204 148 206 132C200 140 188 148 172 148C150 148 130 132 130 106C130 62 194 34 213 0Z"/><path class="star" fill="#4340FF" fill-rule="evenodd" clip-rule="evenodd" d="M213 43L218.438 57.8957C221.326 65.8128 227.491 72.0615 235.303 74.9885L250 80.5L235.303 86.0114C227.491 88.9384 221.326 95.1872 218.438 103.104L213 118L207.562 103.104C204.674 95.1872 198.509 88.9384 190.697 86.0114L176 80.5L190.697 74.9885C198.509 72.0615 204.674 65.8128 207.562 57.8957L213 43Z"/></g><g class="wm"><path class="magic" fill="#fff" fill-rule="evenodd" clip-rule="evenodd" d="M528.66 78.0566L559.097 21.6338H595.202V137.837H561.526V82.8701L528.95 139.762V139.769L528.942 139.762L496.367 82.8701V137.837H462.691V21.6338H498.796L528.66 78.0566ZM848.589 55.2422H796.489V55.3457C782.984 55.5909 772.108 66.4374 772.107 79.7871C772.107 93.1368 783.236 104.228 796.957 104.229H821.495V94.9277H791.163L799.706 67.2549H818.301C818.301 67.2549 818.293 67.2475 818.293 67.2402H845.045V67.2471H854.71V94.9199H854.695V104.221H854.71V137.904H795.91C795.086 137.941 794.261 137.964 793.429 137.964H791.995C763.275 137.964 739.992 114.681 739.992 85.9609V73.6357C739.992 44.9749 763.186 21.7229 791.824 21.6338H854.955L848.589 55.2422ZM1016.59 55.3018H1010.16C1010.16 55.3076 1010.19 55.3701 1010.2 55.3984H967.46C966.873 55.3539 966.278 55.3311 965.677 55.3311C952.134 55.3312 941.161 66.2745 941.161 79.7803C941.161 93.2859 951.407 103.478 964.311 104.184C964.763 104.206 965.216 104.221 965.677 104.221C966.137 104.221 966.591 104.206 967.044 104.184H1020.08V137.904H963.969C963.144 137.941 962.319 137.964 961.487 137.964C932.767 137.964 909.484 114.681 909.484 85.9609V73.6357C909.485 45.2053 932.291 22.1088 960.61 21.6406V21.626H1022.88L1016.59 55.3018ZM902.048 137.837H868.365V21.6338H902.048V137.837ZM750.675 137.614H710.41L674.082 82.6924L637.339 137.614H597.073L653.615 51.75L672.679 22.7998L750.675 137.614Z"/><path class="poker" fill="#4340FF" fill-rule="evenodd" clip-rule="evenodd" d="M532.256 153.215C553.718 153.215 571.117 170.807 571.117 192.507C571.117 203.361 566.763 213.182 559.735 220.299C552.7 227.408 542.983 231.807 532.256 231.807H495.141V257.221H462.268V153.215H532.256ZM735.312 187.455L739.405 183.124L767.695 153.223H807.774L759.449 204.305L809.297 256.998H769.218L739.405 225.484L735.312 221.16V257.221H702.438V153.215H735.312V187.455ZM894.679 183.317H888.319C888.32 183.319 888.342 183.377 888.356 183.406H846.115V192.403H890.146L882.086 218.598H846.115V227.022H898.133V257.169H842.639C841.821 257.199 841.004 257.221 840.187 257.221H813.249V153.215H900.904L894.679 183.317ZM983.544 153.215C1005.01 153.215 1022.41 170.807 1022.41 192.507C1022.41 203.361 1018.06 213.182 1011.02 220.299C1006.28 225.09 1000.32 228.649 993.654 230.454L1018.76 256.998H978.686L954.854 231.807L943.004 219.281V257.221H910.131V153.215H983.544ZM641.262 153.237C669.269 153.654 691.823 174.277 691.823 199.669V210.679C691.823 236.323 668.8 257.117 640.392 257.117C639.575 257.117 638.757 257.094 637.94 257.064H630.928C630.118 257.094 629.3 257.117 628.476 257.117C600.075 257.117 577.045 236.331 577.045 210.679V199.669C577.045 174.284 599.599 153.653 627.606 153.237V153.223H641.262V153.237ZM630.913 183.384C618.321 184.171 608.373 193.51 608.373 205.158C608.373 216.807 618.507 226.324 631.27 226.955H637.606C650.369 226.323 660.502 216.703 660.502 205.158C660.502 193.614 650.562 184.171 637.963 183.384H630.913ZM495.141 200.604H529.931C532.278 200.604 534.411 199.639 535.956 198.079C537.486 196.526 538.444 194.372 538.444 191.987C538.444 187.233 534.633 183.377 529.931 183.377H495.141V200.604ZM942.996 200.604H980.364C982.712 200.604 984.844 199.639 986.39 198.079C987.92 196.526 988.878 194.372 988.878 191.987C988.878 187.233 985.067 183.377 980.364 183.377H942.996V200.604Z"/></g></svg></a>
-  <div class="menu" id="menu">
-    <a href="#/games" data-k="games">Games</a><a href="#/home/features" data-k="features">Features</a><a href="#/solutions" data-k="solutions">Solutions</a><a href="#/process" data-k="process">How we work</a><a href="#/home/backoffice" data-k="backoffice">Back office</a><a href="#/home/company" data-k="company">About us</a><a href="#/partners" data-k="partners">Partners</a>
-  </div>
+  <div class="menu" id="menu"><a href="#/home/why" data-k="why">Why us</a><a href="#/games" data-k="games">Games</a><a href="#/home/features" data-k="features">Features</a><a href="#/home/earn" data-k="earn">How you earn</a><a href="#/solutions" data-k="solutions">Solutions</a><a href="#/home/company" data-k="company">Vision</a><a href="#/partners" data-k="partners">Partners</a></div>
   <button class="tbtn" id="tbtn" type="button" aria-label="Switch to light mode" aria-pressed="false"><svg class="i-sun" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="4.2"/><path d="M12 2.5v2.2M12 19.3v2.2M4.6 4.6l1.6 1.6M17.8 17.8l1.6 1.6M2.5 12h2.2M19.3 12h2.2M4.6 19.4l1.6-1.6M17.8 6.2l1.6-1.6"/></svg><svg class="i-moon" viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.6A8.2 8.2 0 0 1 9.4 4a8.2 8.2 0 1 0 10.6 10.6Z"/></svg></button>
   <a class="btn b-main nav-cta" href="#/contact">Contact us</a>
   <button class="burger" id="burger" aria-label="Open menu" aria-expanded="false"><span></span><span></span><span></span></button>
 </div></nav>
-<div class="mnav" id="mnav"><a href="#/">Home</a><a href="#/games">Games</a><a href="#/home/features">Features</a><a href="#/solutions">Solutions</a><a href="#/process">How we work</a><a href="#/home/backoffice">Back office</a><a href="#/home/company">About us</a><a href="#/partners">Partners</a><a class="btn b-main" href="#/contact">Contact us</a></div>
+<div class="mnav" id="mnav"><a href="#/">Home</a><a href="#/home/why">Why us</a><a href="#/games">Games</a><a href="#/home/features">Features</a><a href="#/home/earn">How you earn</a><a href="#/solutions">Solutions</a><a href="#/home/company">Vision</a><a href="#/partners">Partners</a><a class="btn b-main" href="#/contact">Contact us</a></div>
 <canvas id="stars" aria-hidden="true"></canvas>
 
 <main>
@@ -978,13 +1104,14 @@ body.measure .sin{transform:none!important;opacity:1!important}
 <section class="hero" id="top">
   <div class="herobg" aria-hidden="true"><div class="bgs on" data-bg="land_bd"></div><div class="bgs" data-bg="land_hu"></div><div class="bgs" data-bg="land_ft"></div><video class="hvid" id="hvid" muted autoplay loop playsinline preload="auto"></video></div>
   <button class="fskip" id="fskip" type="button">Skip intro <span aria-hidden="true">&rsaquo;</span></button><i class="fbar" id="fbar" aria-hidden="true"></i>
-  <div class="note" style="right:max(5vw,16px);top:90px"><b>Video: hero</b>The 15 s film (V16) plays clean once on load, then the banner and text come in and the film keeps looping behind them. Skip: button, scroll or Esc. Height is fixed; on wide screens the sides are black.</div>
+  
   <div class="wrap">
     <div>
-      <p class="kick rv">Magic Poker game studio</p>
-      <h1 class="rv" style="--d:.1s"><span class="h1a">Original poker games.</span><span class="h1b">Powered by magic.</span></h1>
-      <p class="lead rv" style="--d:.2s">We make poker games with Magic Cards, legendary bosses and big jackpots for online casino operators. You bring the players, we handle the tech.</p>
+      <p class="kick rv">We reinvent the way poker is played.</p>
+      <h1 class="rv" style="--d:.1s"><span class="h1a">Every hand</span><span class="h1b">is magic.</span></h1>
+      <p class="lead rv" style="--d:.2s">Magic Poker is a game studio for online casino operators. We take the cards players already know and build original games around them: Magic Cards that change a hand, bosses to beat and worlds to discover.</p>
       <div class="row hcta rv" style="--d:.3s"><a class="btn b-main" href="#/contact">Become a partner</a><a class="btn b-line" href="https://kalpha-mp.wgwowgames.com/Game/BossDuel/" target="_blank" rel="noopener">Play the demo <span class="ar" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5"/></svg></span></a></div>
+    <div class="hfacts rv" style="--d:.4s"><div><b>Original gameplay</b><span>New mechanics on cards everyone knows.</span></div><div><b>Distinct worlds</b><span>Each game has its own characters and story.</span></div><div><b>Premium production</b><span>Art, animation and sound made to impress.</span></div></div>
     </div>
     <div class="stagec rv" style="--d:.2s" id="stagec">
       <div class="hglow"></div>
@@ -995,7 +1122,6 @@ body.measure .sin{transform:none!important;opacity:1!important}
   </div>
   <a class="scue" href="#/home/about" aria-label="Scroll to explore"><span>Scroll</span><i></i></a>
 </section>
-
 <section class="sec cosmos who ctr" id="about" data-center>
   <canvas class="sky" aria-hidden="true"></canvas>
   <div class="wfar" id="wfar" aria-hidden="true">
@@ -1004,105 +1130,77 @@ body.measure .sin{transform:none!important;opacity:1!important}
   </div>
   <div class="cwrap cw2" aria-hidden="true"><div class="core" id="core"><i class="ring"></i><i class="flare"></i><i class="flare v"></i><i class="st s2"><b></b></i><i class="st m"><b></b></i></div></div>
   <div class="wrap">
-    <span class="eyebrow">Who we are</span>
-    <p class="big" id="words">Magic Poker is a game studio. We take the poker players already love and add one thing they have never seen: Magic Cards that can turn any hand.</p>
-    <div class="nums rv">
-      <div><b>3</b><span>original poker games, more on the way</span></div>
-      <div><b>5</b><span>signature features: Magic Cards, bonus rounds, jackpot</span></div>
-      <div><b>24/7</b><span>live support from our tech team</span></div>
-      <div><b>HTML5</b><span>mobile first, runs on any screen</span></div>
-    </div>
+    <span class="eyebrow">The challenge</span>
+    <p class="big" id="words">A market full of games. | A shortage of new experiences.</p>
+    <div class="cells rv"><div class="cell"><div class="pan" style="--pc:#4d7a3a" aria-hidden="true"><img data-img="cut_ft" alt="" style="width:820px;left:calc(50% - 409px);top:-170px"></div><b>Games that play alike</b><span>The market is full of similar gameplay and mechanics.</span></div><div class="cell"><div class="pan" style="--pc:#3b4fa8" aria-hidden="true"><img data-img="cut_hu" alt="" style="width:800px;left:calc(50% - 670px);top:-131px"></div><b>Little that is truly new</b><span>Players rarely meet an experience they have not seen before.</span></div><div class="cell"><div class="pan" style="--pc:#7c3aed" aria-hidden="true"><img data-img="cut_hu" alt="" style="width:720px;left:calc(50% - 360px);top:-176px"></div><b>Hard to stand out</b><span>Your lobby looks like the one next door.</span></div><div class="cell"><div class="pan" style="--pc:#a8323b" aria-hidden="true"><img data-img="cut_hu" alt="" style="width:800px;left:calc(50% - 272px);top:0px"></div><b>Too much to learn</b><span>Complex rules turn new players away.</span></div></div>
   </div>
-  <div class="note" style="right:max(5vw,16px);bottom:40px"><b>NUMBERS</b>From the slotsmaker-web-full copy. Add real players, partners and markets live when ready.</div>
 </section>
-
+<section class="sec " id="solution">
+  <div class="wrap"><div class="head c"><span class="eyebrow">Our answer</span><h2 class="rv">Innovation without <span class="hot">complexity.</span></h2><p class="lead rv" style="--d:.1s">We don't make games more complicated. We make them more interesting.</p></div><div class="split"><div class="art rv" data-bg="blur_bd"><img class="ch" data-img="cut_bd" alt=""></div><div class="cells rv" style="--c:2;--d:.15s"><div class="cell"><i class="su" aria-hidden="true">♠&#xFE0E;</i><b>Easy to play</b><span>Familiar poker rules. No lesson needed.</span></div><div class="cell"><i class="su" aria-hidden="true">♥&#xFE0E;</i><b>Unexpected innovation</b><span>Magic Cards and bosses players do not see coming.</span></div><div class="cell"><i class="su" aria-hidden="true">♦&#xFE0E;</i><b>Designed for engagement</b><span>Built around curiosity, discovery and real choices.</span></div><div class="cell"><i class="su" aria-hidden="true">♣&#xFE0E;</i><b>Yours to stand out with</b><span>A portfolio with its own identity.</span></div></div></div></div>
+</section>
+<section class="sec ctr" id="why" data-center>
+  <div class="wrap"><div class="head c"><span class="eyebrow">Why Magic Poker</span><h2 class="rv">Our own math.<br>Our own mechanics.<br><span class="hot">Never a reskin.</span></h2></div><div class="mg"><button type="button" class="mgc" aria-pressed="false"><span class="fl"><span class="fc" style="display:flex"><i style="color:#d21f2b">Q<em>♥&#xFE0E;</em></i><img data-img="cut_hu" alt=""><b>Why now?</b><span>Lobbies are full of games that play alike. The next one has to feel different.</span></span><span class="bk" aria-hidden="true"></span></span></button><button type="button" class="mgc" aria-pressed="false"><span class="fl"><span class="fc" style="display:flex"><i style="color:#1E0A2A">K<em>♠&#xFE0E;</em></i><img data-img="cut_bd" alt=""><b>Why this product?</b><span>Everyone knows the cards. The rules are familiar, so the surprise can do its work.</span></span><span class="bk" aria-hidden="true"></span></span></button><button type="button" class="mgc" aria-pressed="false"><span class="fl"><span class="fc" style="display:flex"><i style="color:#d21f2b">A<em>♦&#xFE0E;</em></i><img data-img="cut_ft" alt=""><b>Why us?</b><span>Our own mechanics, characters and worlds, from first idea to live support.</span></span><span class="bk" aria-hidden="true"></span></span></button></div></div>
+</section>
 <div class="stack" id="stack">
 <section class="sec" id="games">
   <div class="wrap">
-    <div class="head"><span class="eyebrow">Our games</span><h2 class="rv">Three games today.<br><span class="hot">Many more to come.</span></h2><p class="lead rv" style="--d:.1s">Every game keeps the poker rules players trust. Each one is its own world, with its own characters and its own Magic Cards.</p></div>
+    <div class="head"><span class="eyebrow">Our games</span><h2 class="rv">Every game. <span class="hot">A new experience.</span></h2><p class="lead rv" style="--d:.1s">Beyond traditional poker. Each game is an original idea with its own world, never a reskin.</p></div>
     <div class="gpanels" id="gamesGrid"></div>
   </div>
 </section>
-
 <section class="gsx" id="features" style="--n:8">
   <div class="gsx-pin">
     <div class="gsx-bgs" id="gsBgs" aria-hidden="true"></div>
     <canvas class="gsx-dust" id="gsDust" aria-hidden="true"></canvas>
-    <div class="gsx-head"><span class="eyebrow">Features</span><p class="gsx-k">Games that make you</p><h2 class="gsx-verb" id="gsVerb" aria-live="polite">DUEL</h2></div>
+    <div class="gsx-head"><span class="eyebrow">Signature features</span><p class="gsx-k">Familiar cards. Unexpected possibilities.</p><h2 class="gsx-verb" id="gsVerb" aria-live="polite">DUEL</h2></div>
     <div class="gsx-stage" id="gsStage"><div class="gsx-beam" aria-hidden="true"></div><div class="gsx-ribbon" id="gsRib" aria-hidden="true"></div></div>
     <div class="gsx-infos" id="gsInfo"></div>
     <div class="gsx-nav"><button type="button" class="gsx-arr" data-a="-1" aria-label="Previous"><svg viewBox="0 0 24 24"><path d="M15 5l-7 7 7 7"/></svg></button><span class="gsx-count"><b id="gsNum">01</b><i>/</i>08</span><div class="gsx-segs" id="gsSegs"></div><button type="button" class="gsx-arr" data-a="1" aria-label="Next"><svg viewBox="0 0 24 24"><path d="M9 5l7 7-7 7"/></svg></button></div>
-    <div class="note" style="left:max(5vw,16px);top:90px"><b>SHOWCASE</b>Same build as the "Games that make you" ribbon in slotsmaker-web-full: the page pins and scrolling deals the cards. Drag, arrows or keys also work.</div>
+    
   </div>
 </section>
 </div>
-
+<section class="sec " id="promise">
+  <div class="wrap"><div class="head c"><span class="eyebrow">First impressions</span><h2 class="rv">One game. Two good reasons.</h2></div><div class="duo"><div class="pn rv" data-bg="blur_hu"><img data-img="cut_hu" alt=""><small>What players feel</small><h3>Easy to play.<br>Full of surprises.</h3><p>They know the rules from the first hand. Then a Magic Card changes everything.</p></div><div class="pn rv" style="--d:.1s" data-bg="blur_ft"><img data-img="cut_ft" alt=""><small>What operators see</small><h3>Stand out in a<br>crowded market.</h3><p>Original games that give a lobby its own character, from a partner that stays close.</p></div></div></div>
+</section>
+<section class="sec " id="earn">
+  <div class="wrap"><div class="head c"><span class="eyebrow">How you earn</span><h2 class="rv">More reasons to play. <span class="hot">More ways to grow.</span></h2><p class="lead rv" style="--d:.1s">Every game is designed to work on the numbers that make up your revenue.</p></div><div class="cells rv" style="--c:4;--mh:180px;--d:.15s"><div class="cell"><i class="su" aria-hidden="true">♠&#xFE0E;</i><b>Stand out</b><span>Original characters catch the eye in a crowded lobby.</span></div><div class="cell"><i class="su" aria-hidden="true">♥&#xFE0E;</i><b>Start fast</b><span>Familiar rules help new players finish a first round.</span></div><div class="cell"><i class="su" aria-hidden="true">♦&#xFE0E;</i><b>Stay curious</b><span>Magic Cards, bosses and jackpots keep rounds fresh.</span></div><div class="cell"><i class="su" aria-hidden="true">♣&#xFE0E;</i><b>Come back</b><span>New titles and promotions give a reason to return.</span></div></div><div class="eq rv" style="--d:.2s"><div><b>Players</b><span>Stand out</span></div><i>×</i><div><b>Rounds</b><span>Start fast, come back</span></div><i>×</i><div><b>Average bet</b><span>Set by your limits</span></div><i>×</i><div><b>Margin</b><span>Set by the game math</span></div><i>=</i><div class="tot"><b>Gross gaming revenue</b><span>Your share depends on the deal</span></div></div><p class="fine">Design goals, not a performance forecast.</p></div>
+</section>
+<section class="sec " id="results">
+  <div class="wrap"><div class="head c"><span class="eyebrow">Performance</span><h2 class="rv">Innovation backed by results.</h2><p class="lead rv" style="--d:.1s">Original ideas. Measurable impact.</p><p class="smp">Sample data</p></div><div class="mach rv"><div class="in2" aria-hidden="true"><div class="reel"><div class="dg">&nbsp;</div><strong>&nbsp;</strong><small>&nbsp;</small></div><div class="reel"><div class="dg">&nbsp;</div><strong>&nbsp;</strong><small>&nbsp;</small></div><div class="reel"><div class="dg">&nbsp;</div><strong>&nbsp;</strong><small>&nbsp;</small></div></div></div><p class="sr" id="mlive" aria-live="polite"></p><div class="mrow"><button type="button" class="btn spin">Spin for more</button><p><b>3</b> original games in <b>6</b> active markets</p></div><div class="note" style="right:max(5vw,16px);top:calc(100% + 18px)"><b>BEFORE RELEASE</b>All numbers here are samples except the 3 titles. Replace with verified data.</div></div>
+</section>
+<section class="sec " id="company">
+  <div class="wrap"><div class="head c"><span class="eyebrow">Our vision</span><h2 class="rv">The future of poker has no boundaries.</h2><p class="lead rv" style="--d:.1s">Imagine more. Create differently. Set new standards.</p></div><div class="port rv"><div class="grp" aria-hidden="true"><img class="m" data-img="cut_bd" alt=""><img class="r" data-img="cut_ft" alt=""><img class="l" data-img="cut_hu" alt=""></div></div><div class="pw"><button type="button" aria-pressed="true" class=on>Imagine</button><button type="button" aria-pressed="false">Innovate</button><button type="button" aria-pressed="false">Elevate</button></div><div class="pwt"><span class=on>Go beyond the boundaries of the familiar.</span><span>Turn bold ideas into distinctive products.</span><span>Keep raising the standard of quality.</span></div></div>
+</section>
 <section class="sec bo" id="backoffice">
-  <div class="wrap">
-    <div class="bogrid">
-      <div>
-        <span class="eyebrow">Back office</span>
-        <h2 class="rv" style="margin-top:14px">Great decisions are made on data.</h2>
-        <p class="lead rv" style="--d:.1s;margin-top:16px">Our back office gives operators clear reports, game management tools and a team that is always on hand.</p>
-        <div class="kpis rv" style="--d:.2s">
-          <div><b>24/7</b><strong>Live support</strong><span>Table glitches fixed straight away.</span></div>
-          <div><b>1 API</b><strong>Integration</strong><span>Live in days, not months.</span></div>
-          <div><b>Monthly</b><strong>Reports that make sense</strong><span>Who plays, who comes back.</span></div>
-          <div><b>Local</b><strong>Languages + currencies</strong><span>Your players' language, fiat and major crypto.</span></div>
-        </div>
-      </div>
-      <div class="dash rv" id="dash" style="--d:.15s">
+  <div class="wrap"><div class="bogrid"><div><span class="eyebrow">For operators</span><h2 class="rv" style="margin-top:14px">Built for players. Engineered for operators.</h2><p class="lead rv" style="--d:.1s;margin-top:16px">One integration. A complete gaming ecosystem, with a team behind it.</p><div class="row rv" style="--d:.2s;margin-top:28px"><a class="btn b-main" href="#/solutions">See solutions</a><a class="btn b-line" href="#/process">How we work</a></div></div><div class="dash rv" id="dash" style="--d:.15s">
         <div class="top2"><b>Back office overview</b><span class="tag">Sample data</span></div>
         <div class="dk"><div><span>Active players</span><b>12,480</b><em>▲ 8.2%</em></div><div><span>Rounds today</span><b>356K</b><em>▲ 3.1%</em></div><div><span>D7 retention</span><b>41%</b><em>▲ 1.4%</em></div></div>
         <div class="chart"><i style="--h:42%;--d:.05s"></i><i style="--h:58%;--d:.1s"></i><i style="--h:50%;--d:.15s"></i><i style="--h:66%;--d:.2s"></i><i style="--h:61%;--d:.25s"></i><i style="--h:80%;--d:.3s"></i><i style="--h:92%;--d:.35s"></i></div>
         <table class="dt"><tr><th>Game</th><th>Rounds</th><th>D7 retention</th></tr><tr><td>Boss Duel</td><td>148K</td><td>44%</td></tr><tr><td>Final Table</td><td>121K</td><td>39%</td></tr><tr><td>Hands Up</td><td>87K</td><td>36%</td></tr></table>
-      </div>
-    </div>
-    <a class="more rv" href="#/process">See how we build and launch a game with you <span class="ar" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5"/></svg></span></a>
-  </div>
-  <div class="note" style="right:max(5vw,16px);top:90px"><b>BACK OFFICE</b>Dashboard is a mock with sample numbers. Final: screenshot or short clip of the real back office.</div>
+      </div></div><div class="lines rv" style="--d:.1s"><div><b>Seamless integration</b><span>One integration opens the full game portfolio.</span></div><div><b>Powerful back office</b><span>Manage games and monitor operations in one place.</span></div><div><b>Game analytics</b><span>See how each game performs.</span></div><div><b>Player analytics</b><span>Understand player behaviour, with data safeguards.</span></div><div><b>Monthly reports</b><span>Regular reports with ideas for improvement.</span></div><div><b>Promotion management</b><span>Tools for responsible campaigns.</span></div><div><b>Multi-language</b><span>Languages matched to your markets.</span></div><div><b>Multi-currency</b><span>Support for international operations.</span></div><div><b>Dedicated support</b><span>Technical and operational help throughout.</span></div></div></div>
 </section>
-
-<section class="sec about" id="company">
-  <div class="band full rv" data-bg="blur_ft">
-    <div class="wrap"><span class="eyebrow">About Magic Poker</span><h2>Poker, with a little magic.</h2><p class="lead" style="margin-top:14px;color:#e6dcef">One studio. A growing cast of characters players know on sight.</p></div>
-    <div class="cast" aria-hidden="true"><img class="c1" data-img="cut_hu" alt=""><img class="c2" data-img="cut_bd" alt=""><img class="c3" data-img="cut_ft" alt=""></div>
-  </div>
-  <div class="wrap">
-    <div class="abgrid">
-      <div class="rv">
-        <p class="lead" style="max-width:none">Magic Poker is a studio built around one idea: the next favourite casino game is one players have never seen before. We design our own poker games, with our own mechanics and characters, never a reskin. Then we give operators a clean way to put them live.</p>
-        <div class="vals"><div><b>Original</b><span>Our own mechanics and characters.</span></div><div><b>Operator-first</b><span>Built around your brand, markets and players.</span></div><div><b>Always on</b><span>Online casinos never sleep. Neither do we.</span></div></div>
-      </div>
-      <div class="cert rv" style="--d:.1s">
-        <div class="ci"><img class="badge" data-img="p_gli" alt="Gaming Labs Certified RNG"><div><b>Certification</b><span>RNG certified by Gaming Labs International.</span></div></div>
-        <div class="ci"><div class="ph">License</div><div><b>Licensing</b><span>Regulator name and licence number to add.</span></div></div>
-        <div class="ci"><div class="ph">18+</div><div><b>Responsible gaming</b><span>18+ only. Play responsibly.</span></div></div>
-      </div>
-    </div>
-  </div>
-  <div class="note" style="right:max(5vw,16px);top:90px"><b>COMPANY</b>Company intro in the style of a provider "About" page. Need: team or office photo, licence details.</div>
-</section>
-
 <section class="sec ctr" id="partners" data-center>
   <div class="wrap">
-    <div class="head"><span class="eyebrow">Partners</span><h2 class="rv">Played on tables we are proud of.</h2><p class="lead rv" style="--d:.1s">We work side by side with professional operators and platforms to bring players original, refreshing poker games.</p></div>
+    <div class="head"><span class="eyebrow">Partners</span><h2 class="rv">Great partnerships.<br>Extraordinary possibilities.</h2><p class="lead rv" style="--d:.1s">Operators, aggregators and platforms. We grow together, for the long term.</p></div>
     <div class="plogos rv" id="plogos"></div>
     <a class="more rv" href="#/partners">See all partners <span class="ar" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5"/></svg></span></a>
   </div>
   <div class="note" style="left:max(5vw,16px);top:90px"><b>LOGOS</b>Partner logos from the slotsmaker-web-full folder. Confirm the final list before launch.</div>
 </section>
-
+<section class="sec " id="trust">
+  <div class="wrap"><div class="head c"><span class="eyebrow">Certification and compliance</span><h2 class="rv">Creativity meets integrity.</h2><p class="lead rv" style="--d:.1s">Built on trust. Designed with responsibility.</p></div><div class="cells rv" style="--c:3;--mh:170px;--d:.15s"><div class="cell"><img class="trustbadge" style="position:absolute;right:16px;top:16px;height:44px;width:auto;background:#fff;border-radius:8px;padding:5px" data-img="p_gli" alt="Gaming Labs Certified"><b>Game certification</b><span>RNG certified by Gaming Labs International.</span></div><div class="cell"><i class="tg" style="font-style:normal">To confirm</i><b>Fair play</b><span>How random number generation and game integrity are tested.</span></div><div class="cell"><i class="tg" style="font-style:normal">To confirm</i><b>Regulatory compliance</b><span>Licences and approved jurisdictions.</span></div><div class="cell"><i class="tg" style="font-style:normal">To confirm</i><b>Data security</b><span>How player and operator data is protected.</span></div><div class="cell"><i class="tg" style="font-style:normal">To confirm</i><b>System reliability</b><span>Uptime and stability in live operation.</span></div><div class="cell"><i class="tg ok" style="font-style:normal">18+</i><b>Responsible gaming</b><span>18+ only. Safeguards that support safe play.</span></div></div><div class="note" style="right:max(5vw,16px);top:calc(100% + 18px)"><b>BEFORE RELEASE</b>GLI certificate comes from V3. Check holder, scope and permission to show the mark. Other cards need documents.</div></div>
+</section>
 <section class="sec cosmos vision ctr" id="vision" data-center>
   <canvas class="sky" aria-hidden="true"></canvas>
   <div class="drift" id="drift" aria-hidden="true"></div>
   <div class="wrap">
     <div class="vlogo" id="finLogo"></div>
-    <span class="eyebrow">Our vision</span>
-    <h2 class="rv">Original poker, built to be played everywhere.</h2>
-    <p class="lead rv" style="--d:.1s;margin-top:20px">More games are on the way. Every one of them will start with the same promise.</p>
+    <span class="eyebrow">Start here</span>
+    <h2 class="rv">Let's create what's next in poker.</h2>
+    <p class="lead rv" style="--d:.1s;margin-top:20px">Explore the games, play a demo, then talk to our business team about integration.</p>
     <p class="tagline rv" style="--d:.2s">Every hand is <span class="hot">magic</span>.</p>
-    <div class="row rv" style="--d:.3s"><a class="btn b-main" href="#/contact">Become a partner</a><a class="btn b-line" href="#/games">See our games</a></div>
+    <div class="row rv" style="--d:.3s"><a class="btn b-main" href="#/contact">Become a partner</a><a class="btn b-line" href="#/contact">Request a demo</a></div>
   </div>
 </section>
 </div>
@@ -1207,11 +1305,11 @@ body.measure .sin{transform:none!important;opacity:1!important}
   <div class="fcols">
     <div><a href="#/" class="brand" aria-label="Magic Poker home"><svg xmlns="http://www.w3.org/2000/svg" class="mp4s mp4s--static" viewBox="0 0 1023 266" role="img" aria-label="Magic Poker"><g class="sym"><g class="suit club" fill="#fff"><circle cx="213" cy="44" r="40"/><circle cx="172" cy="100" r="40"/><circle cx="254" cy="100" r="40"/><circle cx="213" cy="92" r="24"/><path d="M213 84C218 122 226 150 242 170L184 170C200 150 208 122 213 84Z"/></g><path class="suit diamond" fill="#4340FF" d="M213 0C238 34 260 60 284 85C260 110 238 136 213 170C188 136 166 110 142 85C166 60 188 34 213 0Z"/><path class="suit heart" fill="#fff" d="M213 168C178 134 128 104 128 60C128 28 150 6 180 6C196 6 207 16 213 30C219 16 230 6 246 6C276 6 298 28 298 60C298 104 248 134 213 168Z"/><path class="m" fill="#fff" fill-rule="evenodd" clip-rule="evenodd" d="M203.733 132.179C205.012 133.019 206.395 133.695 207.868 134.178C207.28 137.671 206.611 141.394 205.867 145.102L143.755 191.743L76.6898 141.387V266L0 208.717V0H13.2019L76.6898 47.6739L111.483 73.796L209.765 0H213C198.087 29.1245 184.588 49.3683 158.772 69.9613C118.437 102.133 140.81 144.121 172.331 146.15C186.849 147.079 197.135 139.662 203.733 132.179Z"/><path class="p" fill="#4340FF" fill-rule="evenodd" clip-rule="evenodd" d="M322.931 0H213V0.624256C227.734 29.4069 241.185 49.502 266.731 69.9464C306.943 102.118 284.638 144.107 253.22 146.135C238.827 147.057 228.609 139.737 222.032 132.298C220.719 133.13 219.303 133.799 217.805 134.26C218.925 140.97 220.363 148.543 222.032 155.135C222.232 155.93 222.328 156.725 222.328 157.506C222.328 162.567 218.287 166.959 213 167.13V266L289.458 208.717V188.548H322.931C348.906 188.548 372.42 177.995 389.445 160.939C406.47 143.876 417 120.311 417 94.2775C417 42.2116 374.882 0 322.931 0ZM354.245 95.5112C354.245 112.879 340.193 126.962 322.864 126.962H292.098V62.3587H322.864C340.193 62.3587 354.245 76.4342 354.245 93.8093V95.5112Z"/><path class="spade" fill="#4340FF" d="M213 0C232 34 296 62 296 106C296 132 276 148 254 148C238 148 226 140 220 132C222 148 228 160 238 170L188 170C198 160 204 148 206 132C200 140 188 148 172 148C150 148 130 132 130 106C130 62 194 34 213 0Z"/><path class="star" fill="#4340FF" fill-rule="evenodd" clip-rule="evenodd" d="M213 43L218.438 57.8957C221.326 65.8128 227.491 72.0615 235.303 74.9885L250 80.5L235.303 86.0114C227.491 88.9384 221.326 95.1872 218.438 103.104L213 118L207.562 103.104C204.674 95.1872 198.509 88.9384 190.697 86.0114L176 80.5L190.697 74.9885C198.509 72.0615 204.674 65.8128 207.562 57.8957L213 43Z"/></g><g class="wm"><path class="magic" fill="#fff" fill-rule="evenodd" clip-rule="evenodd" d="M528.66 78.0566L559.097 21.6338H595.202V137.837H561.526V82.8701L528.95 139.762V139.769L528.942 139.762L496.367 82.8701V137.837H462.691V21.6338H498.796L528.66 78.0566ZM848.589 55.2422H796.489V55.3457C782.984 55.5909 772.108 66.4374 772.107 79.7871C772.107 93.1368 783.236 104.228 796.957 104.229H821.495V94.9277H791.163L799.706 67.2549H818.301C818.301 67.2549 818.293 67.2475 818.293 67.2402H845.045V67.2471H854.71V94.9199H854.695V104.221H854.71V137.904H795.91C795.086 137.941 794.261 137.964 793.429 137.964H791.995C763.275 137.964 739.992 114.681 739.992 85.9609V73.6357C739.992 44.9749 763.186 21.7229 791.824 21.6338H854.955L848.589 55.2422ZM1016.59 55.3018H1010.16C1010.16 55.3076 1010.19 55.3701 1010.2 55.3984H967.46C966.873 55.3539 966.278 55.3311 965.677 55.3311C952.134 55.3312 941.161 66.2745 941.161 79.7803C941.161 93.2859 951.407 103.478 964.311 104.184C964.763 104.206 965.216 104.221 965.677 104.221C966.137 104.221 966.591 104.206 967.044 104.184H1020.08V137.904H963.969C963.144 137.941 962.319 137.964 961.487 137.964C932.767 137.964 909.484 114.681 909.484 85.9609V73.6357C909.485 45.2053 932.291 22.1088 960.61 21.6406V21.626H1022.88L1016.59 55.3018ZM902.048 137.837H868.365V21.6338H902.048V137.837ZM750.675 137.614H710.41L674.082 82.6924L637.339 137.614H597.073L653.615 51.75L672.679 22.7998L750.675 137.614Z"/><path class="poker" fill="#4340FF" fill-rule="evenodd" clip-rule="evenodd" d="M532.256 153.215C553.718 153.215 571.117 170.807 571.117 192.507C571.117 203.361 566.763 213.182 559.735 220.299C552.7 227.408 542.983 231.807 532.256 231.807H495.141V257.221H462.268V153.215H532.256ZM735.312 187.455L739.405 183.124L767.695 153.223H807.774L759.449 204.305L809.297 256.998H769.218L739.405 225.484L735.312 221.16V257.221H702.438V153.215H735.312V187.455ZM894.679 183.317H888.319C888.32 183.319 888.342 183.377 888.356 183.406H846.115V192.403H890.146L882.086 218.598H846.115V227.022H898.133V257.169H842.639C841.821 257.199 841.004 257.221 840.187 257.221H813.249V153.215H900.904L894.679 183.317ZM983.544 153.215C1005.01 153.215 1022.41 170.807 1022.41 192.507C1022.41 203.361 1018.06 213.182 1011.02 220.299C1006.28 225.09 1000.32 228.649 993.654 230.454L1018.76 256.998H978.686L954.854 231.807L943.004 219.281V257.221H910.131V153.215H983.544ZM641.262 153.237C669.269 153.654 691.823 174.277 691.823 199.669V210.679C691.823 236.323 668.8 257.117 640.392 257.117C639.575 257.117 638.757 257.094 637.94 257.064H630.928C630.118 257.094 629.3 257.117 628.476 257.117C600.075 257.117 577.045 236.331 577.045 210.679V199.669C577.045 174.284 599.599 153.653 627.606 153.237V153.223H641.262V153.237ZM630.913 183.384C618.321 184.171 608.373 193.51 608.373 205.158C608.373 216.807 618.507 226.324 631.27 226.955H637.606C650.369 226.323 660.502 216.703 660.502 205.158C660.502 193.614 650.562 184.171 637.963 183.384H630.913ZM495.141 200.604H529.931C532.278 200.604 534.411 199.639 535.956 198.079C537.486 196.526 538.444 194.372 538.444 191.987C538.444 187.233 534.633 183.377 529.931 183.377H495.141V200.604ZM942.996 200.604H980.364C982.712 200.604 984.844 199.639 986.39 198.079C987.92 196.526 988.878 194.372 988.878 191.987C988.878 187.233 985.067 183.377 980.364 183.377H942.996V200.604Z"/></g></svg></a><p style="margin-top:16px;max-width:30ch">Original poker games with Magic Cards. Every hand is magic.</p></div>
     <div><h4>Games</h4><a href="#/game/boss-duel">Boss Duel</a><a href="#/game/final-table">Final Table</a><a href="#/game/hands-up">Hands Up</a><a href="#/games">All games</a></div>
-    <div><h4>Company</h4><a href="#/home/company">About us</a><a href="#/home/backoffice">Back office</a><a href="#/solutions">Solutions</a><a href="#/process">How we work</a><a href="#/partners">Partners</a><a href="#/contact">Contact us</a></div>
+    <div><h4>Company</h4><a href="#/home/company">Our vision</a><a href="#/home/backoffice">Back office</a><a href="#/solutions">Solutions</a><a href="#/process">How we work</a><a href="#/partners">Partners</a><a href="#/contact">Contact us</a></div>
     <div><h4>Follow</h4><a href="#/">Telegram</a><a href="#/">Facebook</a><a href="#/">Instagram</a><a href="#/">LinkedIn</a><a href="#/">YouTube</a></div>
     <div><h4>Legal</h4><a href="#/">Responsible gaming</a><a href="#/">Privacy policy</a><a href="#/">KYC policy</a><a href="#/">Terms</a></div>
   </div>
-  <div class="fbot"><span><span class="age">18+</span>Play responsibly. For licensed operators only.</span><span>© 2026 Magic Poker. All rights reserved. Prototype V3.</span></div>
+  <div class="fbot"><span><span class="age">18+</span>Play responsibly. For licensed operators only.</span><span>© 2026 Magic Poker. All rights reserved. Prototype V4, option F.</span></div>
 </div></footer>
 <div class="toast" id="toast" role="status"></div>
 <button class="ntoggle" id="ntoggle" aria-pressed="true">Hide notes</button>
@@ -1355,6 +1453,7 @@ function duel(){const T=$('.table'),R=$('#result'),C=id=>document.getElementById
  const o=new IntersectionObserver(es=>{if(es[0].isIntersecting){els.forEach(run);o.disconnect();}},{threshold:.35});o.observe($('#dash'));})();
 fillImgs(document);
 /* v0.17 opening film: on a fresh load of the home page it plays once, then the banner deals in */
+if(!location.hash||location.hash==='#/'){history.scrollRestoration='manual';scrollTo(0,0);}
 const FILM=(function(){const v=$('#hvid'),sk=$('#fskip'),bar=$('#fbar'),h=location.hash,atTop=!h||h==='#'||h==='#/';
  if(reduce||!atTop||!v){[sk,bar].forEach(x=>x&&x.remove());return {wait:false,idle:()=>false};}
  document.body.classList.add('film');v.loop=false;v.autoplay=false;let done=false,started=false;
@@ -1365,7 +1464,7 @@ const FILM=(function(){const v=$('#hvid'),sk=$('#fskip'),bar=$('#fbar'),h=locati
  v.addEventListener('ended',end);v.addEventListener('error',end);sk.addEventListener('click',end);
  v.addEventListener('timeupdate',()=>{if(!done&&v.duration)bar.style.transform=`scaleX(${(v.currentTime/v.duration).toFixed(3)})`;});
  return {wait:true,idle:()=>!started,go(){if(started||done)return;started=true;addEventListener('scroll',onS,{passive:true});addEventListener('keydown',onK);
-  try{v.currentTime=0;}catch(e){}v.play().catch(end);setTimeout(()=>{if(!done&&v.currentTime===0)end();},5000);}};})();
+  const st=()=>{if(!v.getAttribute('src'))v.src=FILMSRC;v.play().catch(e=>{if(e.name!=='AbortError')end();});setTimeout(()=>{if(!done&&v.currentTime===0&&!document.hidden)end();},8000);};if(document.hidden)document.addEventListener('visibilitychange',function f(){if(!document.hidden){document.removeEventListener('visibilitychange',f);st();}});else st();}};})();
 const heroGo=()=>{if(FILM.wait)FILM.go();else document.body.classList.add('dealt');};
 /* intro: the four suits become the logo, once */
 (function(){const it=$('#intro');let seen=false;try{seen=sessionStorage.getItem('mpIntro')==='1';sessionStorage.setItem('mpIntro','1');}catch(e){}
@@ -1387,7 +1486,7 @@ const bgs=$$('.bgs');let bi=0;
 function setG(i){bi=i;bgs.forEach((x,j)=>x.classList.toggle('on',j===i));}
 if(!reduce)setInterval(()=>{if(document.body.classList.contains('home'))setG((bi+1)%3);},6000);
 (function(){const v=$('#hvid'),hb=$('.herobg');if(reduce){v.remove();return;}v.addEventListener('playing',()=>{v.classList.add('on');hb.classList.add('vid');},{once:true});
- v.src=FILMSRC;if(!FILM.wait)v.play().catch(()=>{});
+ if(!v.getAttribute('src'))v.src=FILMSRC;if(!FILM.wait)v.play().catch(()=>{});
  new IntersectionObserver(e=>{if(FILM.idle())return;if(e[0].isIntersecting)v.play().catch(()=>{});else v.pause();}).observe(v);})();
 /* hero depth: layers follow the pointer, eased */
 const heroEl=$('.hero');let tx=0,ty=0,cx2=0,cy2=0,pr=0;
@@ -1420,11 +1519,11 @@ function par(){cx2+=(tx-cx2)*.07;cy2+=(ty-cy2)*.07;heroEl.style.setProperty('--p
  el.querySelectorAll('path').forEach(p=>p.style.setProperty('--len',p.getTotalLength()));
  new IntersectionObserver(es=>{if(es[0].isIntersecting)el.classList.add('draw');},{threshold:.3}).observe(el);})();
 /* who-we-are words */
-const wd=$('#words');wd.innerHTML=wd.textContent.split(' ').map(w=>`<span class="w">${w}</span>`).join(' ');const ws=$$('#words .w');
+const wd=$('#words');wd.innerHTML=wd.textContent.split(' ').map(w=>w==='|'?'<br>':`<span class="w">${w}</span>`).join(' ');const ws=$$('#words .w');
 function words(){const r=wd.getBoundingClientRect();const p=Math.min(1,Math.max(0,(innerHeight*.9-r.top)/(innerHeight*.45)));const n=Math.round(p*ws.length);ws.forEach((w,i)=>w.classList.toggle('on',reduce||i<n));}
 /* reveal */
 /* V3 scroll-in */
-(function(){if(reduce)return;const items=$$('#about>.wrap,#games>.wrap,#backoffice>.wrap,#company .wrap,#partners>.wrap,#vision>.wrap');items.forEach(w=>w.classList.add('sin'));let q=0;
+(function(){if(reduce)return;const items=$$('#about>.wrap,#solution>.wrap,#why>.wrap,#games>.wrap,#promise>.wrap,#earn>.wrap,#results>.wrap,#company .wrap,#backoffice>.wrap,#partners>.wrap,#trust>.wrap,#vision>.wrap');items.forEach(w=>w.classList.add('sin'));let q=0;
  const cl=(v)=>Math.max(0,Math.min(1,v));
  function upd(){q=0;if(!document.body.classList.contains('home')||document.body.classList.contains('measure'))return;const vh=innerHeight;
   items.forEach(w=>{const r=w.parentElement.getBoundingClientRect();if(r.bottom<-vh||r.top>vh*2)return;
@@ -1432,6 +1531,66 @@ function words(){const r=wd.getBoundingClientRect();const p=Math.min(1,Math.max(
    w.style.transform=`translate3d(0,${((1-pe)*90-ee*60).toFixed(1)}px,0) scale(${(.955+.045*pe-.04*ee).toFixed(4)})`;
    w.style.opacity=(Math.min(1,.1+.9*pe)*(1-.75*ee)).toFixed(3);});}
  const kick=()=>{if(!q)q=requestAnimationFrame(upd);};addEventListener('scroll',kick,{passive:true});addEventListener('resize',kick);addEventListener('hashchange',()=>setTimeout(kick,80));kick();})();
+/* ===== juice: pointer, light, tilt, bursts (one frame per move; canvas rests when empty) ===== */
+(function(){const MODE='F',fine=matchMedia('(hover:hover) and (pointer:fine)').matches;
+ const fx=document.createElement('canvas');fx.id='mpfx';fx.setAttribute('aria-hidden','true');document.body.append(fx);const g=fx.getContext('2d');
+ let D=1;const size=()=>{D=Math.min(2,devicePixelRatio||1);fx.width=innerWidth*D;fx.height=innerHeight*D;};size();addEventListener('resize',size);
+ const LC=['#5B2BD6','#B31FE0','#D6257F','#C98A00'];const S=['♠','♥','♦','♣'],COL=['#fff','#E07BFF','#B58CFF','#FFD36A'];let A=[],r=0,lt=0;
+ const star=(x,y,s,a)=>{g.save();g.translate(x,y);g.rotate(a);g.beginPath();for(let i=0;i<8;i++){const q=i%2?s*.26:s,t=i*Math.PI/4;g.lineTo(Math.cos(t)*q,Math.sin(t)*q);}g.closePath();g.fill();g.restore();};
+ function loop(t){const dt=Math.min(40,t-lt||16)/16;lt=t;g.setTransform(D,0,0,D,0,0);g.clearRect(0,0,innerWidth,innerHeight);
+  A=A.filter(p=>(p.l-=p.d*dt)>0);for(const p of A){p.x+=p.vx*dt;p.y+=p.vy*dt;p.vy+=p.gr*dt;p.vx*=.985;p.a+=p.va*dt;g.globalAlpha=Math.min(1,p.l*1.6)*p.o;g.fillStyle=p.c;
+   if(p.t){g.save();g.translate(p.x,p.y);g.rotate(p.a);g.font=`${p.s}px "Apple Symbols","Segoe UI Symbol",serif`;g.textAlign='center';g.textBaseline='middle';g.fillText(p.t+'︎',0,0);g.restore();}else star(p.x,p.y,p.s*Math.min(1,p.l*1.5),p.a);}
+  g.globalAlpha=1;r=A.length?requestAnimationFrame(loop):0;}
+ const add=p=>{if(reduce||A.length>260)return;A.push(Object.assign({vx:0,vy:0,gr:0,a:Math.random()*6,va:(Math.random()-.5)*.12,l:1,d:.025,o:1,s:8,c:COL[Math.random()*4|0]},p));if(!r){lt=performance.now();r=requestAnimationFrame(loop);}};
+ window.burst=(x,y,n=18,pw=1)=>{for(let i=0;i<n;i++){const a=Math.random()*6.283,v=(2+Math.random()*5.5)*pw;add({x,y,vx:Math.cos(a)*v,vy:Math.sin(a)*v-2,gr:.16,d:.014+Math.random()*.012,s:i%2?20+Math.random()*12:6+Math.random()*7,t:i%2?S[i/2%4|0]:0});}};
+ const typing=e=>e.target.closest&&e.target.closest('input,textarea,select');
+ addEventListener('pointerdown',e=>{if(!typing(e))burst(e.clientX,e.clientY,e.target.closest('a,button')?20:9,e.target.closest('a,button')?1:.6);});
+ if(!fine||reduce)return;
+ let ring=null,rx=0,ry=0,rq=0,px=0,py=0,lx=0,ly=0,ev=null,q=0,si=0;
+ if(MODE==='D'){ring=document.createElement('div');ring.id='ring';ring.setAttribute('aria-hidden','true');document.body.append(ring);}
+ const rl=()=>{rx+=(px-rx)*.2;ry+=(py-ry)*.2;ring.style.transform=`translate3d(${rx.toFixed(1)}px,${ry.toFixed(1)}px,0)`;rq=Math.abs(px-rx)+Math.abs(py-ry)>.3?requestAnimationFrame(rl):0;};
+ const TILT='.cell,.bx,.mgc',SPOT='.cell,.spot,.bx,.mgc';let tl=null,mag=null;
+ function move(){q=0;const e=ev,T=e.target.closest?e.target:document.body;px=e.clientX;py=e.clientY;
+  const d=Math.hypot(px-lx,py-ly);
+  if(d>(MODE==='E'?46:MODE==='D'?70:MODE==='F'?22:16)){lx=px;ly=py;
+   if(MODE==='C')for(let i=0;i<2;i++)add({x:px+(Math.random()-.5)*10,y:py+(Math.random()-.5)*10,vx:(Math.random()-.5)*.8,vy:.2+Math.random()*.6,gr:.015,s:3+Math.random()*6,d:.022,o:.9});
+   /* F: the dense drifting trail of C, drawn with the card suits of E */
+   if(MODE==='F')for(let i=0;i<2;i++){add({x:px+(Math.random()-.5)*12,y:py+(Math.random()-.5)*12,vx:(Math.random()-.5)*.8,vy:.2+Math.random()*.6,gr:.015,t:S[si%4],s:15+Math.random()*12,d:.022,o:.95,a:(Math.random()-.5)*.9,va:(Math.random()-.5)*.04,c:(document.documentElement.dataset.theme==='light'?LC:COL)[Math.random()*4|0]});si++;}
+   if(MODE==='E'){add({x:px,y:py+6,vy:.3,gr:.03,t:S[si%4],c:si%2?'#E07BFF':'#fff',s:22,d:.02,o:.75,va:.03});si++;}}
+  if(ring){if(!ring.classList.contains('on')){rx=px;ry=py;ring.classList.add('on');}const L=T.closest('.gsx-stage')?'Drag':T.closest('.gp:not(.soon2),.hcard3')?'View':'';ring.classList.toggle('lab',!!L);ring.textContent=L;ring.classList.toggle('hot',!L&&!!T.closest('a,button,.cell'));if(!rq)rq=requestAnimationFrame(rl);}
+  const s=T.closest(SPOT);if(s){const b=s.getBoundingClientRect(),x=(px-b.left)/b.width,y=(py-b.top)/b.height;s.style.setProperty('--mx',(x*100).toFixed(1)+'%');s.style.setProperty('--my',(y*100).toFixed(1)+'%');
+   if(s.matches(TILT)){const X=((.5-y)*9).toFixed(2),Y=((x-.5)*11).toFixed(2);if(s.matches('.mgc')){s.style.setProperty('--rx',X*1.6+'deg');s.style.setProperty('--ry',Y*1.6+'deg');}else s.style.transform=`perspective(900px) rotateX(${X}deg) rotateY(${Y}deg)`;}}
+  if(tl&&tl!==s){tl.style.transform='';tl.style.removeProperty('--rx');tl.style.removeProperty('--ry');}tl=s;
+  const m=T.closest('.btn');if(mag&&mag!==m)mag.style.translate='';if(m){const b=m.getBoundingClientRect(),o=mag===m&&m._t||[0,0];const x=(px-(b.left-o[0]+b.width/2))*.22,y=(py-(b.top-o[1]+b.height/2))*.3;m._t=[0,0];m.style.translate=`${x.toFixed(1)}px ${y.toFixed(1)}px`;}mag=m;
+  /* letters of the big statement rise toward the pointer */
+  const h=$('#why h2');if(h){const b=h.getBoundingClientRect(),near=py>b.top-120&&py<b.bottom+120;if(near||h._n)h.querySelectorAll('.lt').forEach(l=>{const c=l._c||(l._c=[l.offsetLeft+l.offsetWidth/2,l.offsetTop+l.offsetHeight/2,l.offsetParent]);const pb=c[2]===h._p?h._b:(h._p=c[2],h._b=c[2].getBoundingClientRect());const k=near?Math.max(0,1-Math.hypot(px-pb.left-c[0],py-pb.top-c[1])/130):0;l.style.transform=k?`translateY(${(-16*k).toFixed(1)}px) scale(${(1+.22*k).toFixed(3)}) rotate(${((px-pb.left-c[0])*-.05*k).toFixed(1)}deg)`:'';});h._p=null;h._n=near;}
+  const v=$('#company .grp');if(v&&T.closest('#company')){v.style.setProperty('--px',(px/innerWidth*2-1).toFixed(3));v.style.setProperty('--py',(py/innerHeight*2-1).toFixed(3));}}
+ addEventListener('pointermove',e=>{if(e.pointerType!=='mouse')return;ev=e;if(!q)q=requestAnimationFrame(move);},{passive:true});
+ document.documentElement.addEventListener('pointerleave',()=>{ring&&ring.classList.remove('on');});
+ addEventListener('resize',()=>$$('#why .lt').forEach(l=>l._c=null));
+})();
+/* split the big statement into letters; keep the gradient by giving each letter its own colour */
+(function(){const h=$('#why h2');if(!h||reduce)return;h.setAttribute('aria-label',h.textContent.replace(/\.(?=\S)/g,'. '));const mix=t=>{const a=[[139,59,255],[212,59,255],[255,107,213]],i=t<.7?0:1,k=i?(t-.7)/.3:t/.7;return `rgb(${a[i].map((v,j)=>Math.round(v+(a[i+1][j]-v)*k))})`;};
+ const walk=(n,hot,tot)=>{[...n.childNodes].forEach(c=>{if(c.nodeType===3){const f=document.createDocumentFragment();let i=0;c.textContent.split(/(\s+)/).forEach(w=>{if(!w.trim()){f.append(w);i+=w.length;return;}const s=document.createElement('span');s.className='wd';s.setAttribute('aria-hidden','true');[...w].forEach(x=>{const l=document.createElement('span');l.className='lt';l.textContent=x;if(hot)l.style.color=mix(i/tot);i++;s.append(l);});f.append(s);});c.replaceWith(f);}else if(c.nodeType===1)walk(c,hot||c.classList.contains('hot'),c.textContent.length);});};walk(h,false,1);const ho=h.querySelector('.hot');if(ho){ho.style.background='none';}})();
+/* count up, once, when seen */
+(function(){const run=el=>{const m=el.textContent.match(/^([\d,.]+)(.*)$/);if(!m||reduce)return;const dec=(m[1].split('.')[1]||'').length,end=parseFloat(m[1].replace(/,/g,'')),t0=performance.now();const f=t=>{const k=Math.min(1,(t-t0)/1600),e=1-Math.pow(1-k,4);el.textContent=(end*e).toLocaleString('en-US',{minimumFractionDigits:dec,maximumFractionDigits:dec})+m[2];if(k<1)requestAnimationFrame(f);};requestAnimationFrame(f);};
+ const o=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){o.unobserve(e.target);run(e.target);}}),{threshold:.6});$$('#results .n').forEach(x=>o.observe(x));})();
+(function(){const C=$$('.mgc');const up=(c,b)=>{c.classList.toggle('up',b);c.setAttribute('aria-pressed',String(b));};
+ const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){o.disconnect();C.forEach((c,i)=>setTimeout(()=>{up(c,true);const b=c.getBoundingClientRect();if(window.burst)burst(b.left+b.width/2,b.top+b.height/2,12,.9);},reduce?0:500+i*320));}},{threshold:.45});o.observe($('.mg'));
+ C.forEach(c=>c.addEventListener('click',()=>up(c,!c.classList.contains('up'))));
+ const h=$('.hand'),o2=new IntersectionObserver(e=>{if(e[0].isIntersecting){o2.disconnect();setTimeout(()=>h.classList.add('done'),1700);}},{threshold:.2});if(h)o2.observe(h);
+ /* the light walks along the panorama when nobody is pointing at it */
+ const W=$$('.pan');let k=0;if(!reduce)setInterval(()=>{if($('#about').classList.contains('zz'))return;W.forEach((w,i)=>w.classList.toggle('wk',i===k));k=(k+1)%W.length;},1500);
+ const B=$$('.pw button'),T=$$('.pwt span');const on=i=>{B.forEach((b,k)=>{b.classList.toggle('on',k===i);b.setAttribute('aria-pressed',String(k===i));});T.forEach((t,k)=>t.classList.toggle('on',k===i));};B.forEach((b,i)=>{b.addEventListener('pointerenter',()=>on(i));b.addEventListener('focus',()=>on(i));b.addEventListener('click',()=>on(i));});})();
+(function(){const P=$$('.pnl');const on=i=>P.forEach((p,k)=>{p.classList.toggle('on',k===i);p.setAttribute('aria-expanded',String(k===i));});P.forEach((p,i)=>{p.addEventListener('pointerenter',e=>{if(e.pointerType==='mouse')on(i);});p.addEventListener('focus',()=>on(i));p.addEventListener('click',()=>on(i));});
+ /* the machine */
+ const SETS=[[["48,200", "Monthly active players", "Unique players per month"], ["10.6M", "Monthly game rounds", "Rounds played per month"], ["41%", "Day 7 retention", "Players back after a week"]], [["14 min", "Average session", "Length of one game session"], ["58%", "Returning players", "Share who come back"], ["92%", "First-round completion", "How easy a game is to start"]]],R=$$('.reel'),M=$('.mach');let n=-1,busy=0;
+ const put=(r,d,j)=>{const g=r.querySelector('.dg');g.innerHTML=[...d[0]].map((c,i)=>/\d/.test(c)?`<span class="c" style="--t:${1.1+j*.45+i*.08}s">${'0123456789'.repeat(3).split('').map(x=>`<u>${x}</u>`).join('')}</span>`:`<i>${c===' '?'&nbsp;':c}</i>`).join('');r.querySelector('strong').textContent=d[1];r.querySelector('small').textContent=d[2];
+  const ds=d[0].replace(/\D/g,'');g.offsetWidth;requestAnimationFrame(()=>g.querySelectorAll('.c').forEach((c,i)=>c.style.transform=`translateY(${-(20+ +ds[i])}em)`));};
+ const spin=user=>{if(busy)return;n=(n+1)%SETS.length;busy=1;R.forEach((r,j)=>put(r,SETS[n][j],j));$('#mlive').textContent=SETS[n].map(d=>d[1]+': '+d[0]).join('. ');
+  setTimeout(()=>{busy=0;M.classList.remove('win');M.offsetWidth;M.classList.add('win');if(user&&window.burst){const b=M.getBoundingClientRect();[.2,.5,.8].forEach(k=>burst(b.left+b.width*k,b.top+b.height*.4,16,1.2));}},reduce?0:2300);};
+ $('.spin').addEventListener('click',()=>spin(true));const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){o.disconnect();spin(false);}},{threshold:.5});o.observe(M);})();
+
 /* V3: curtain reveal needs an inner layer (a clipped element is never seen as on screen) */
 $$('.sec h2.rv,.hero h1.rv').forEach(h=>{if(!h.querySelector(':scope>.cur'))h.innerHTML=`<span class="cur">${h.innerHTML}</span>`;});
 const io=new IntersectionObserver(es=>es.forEach(en=>{if(en.isIntersecting){en.target.classList.add('in');io.unobserve(en.target);}}),{threshold:.12});
@@ -1477,9 +1636,9 @@ function buildTrail0(){
  const mr=mainEl.getBoundingClientRect(),W=mainEl.clientWidth,narrow=W<700,box=el=>{const r=el.getBoundingClientRect();return {x:r.left-mr.left,y:r.top-mr.top,w:r.width,h:r.height};};
  const sc=$('#stagec'),s0=box(sc),sOff=new DOMMatrix(getComputedStyle(sc).transform).m42,scx=s0.x+s0.w*.5,scy=s0.y+s0.h*.5-sOff;
  const [xs,ys]=starAt(mr);
- const wb=$('#backoffice .wrap'),txL=box(wb).x+parseFloat(getComputedStyle(wb).paddingLeft),g=Math.max(8,txL*.42),gR=W-g,A=Math.min(9,g*.12);
+ const wb=$('#games .wrap'),txL=box(wb).x+parseFloat(getComputedStyle(wb).paddingLeft),g=Math.max(8,txL*.42),gR=W-g,A=Math.min(9,g*.12);
  const eb=sel=>{const e=$(sel+' .eyebrow'),b=box(e);return {sec:e.closest('section'),x:b.x,w:b.w,y:b.y+b.h/2,ctr:e.closest('section').hasAttribute('data-center')};};
- const mid=['#games','#backoffice','#company','#partners'].map(eb),fin=eb('#vision'),ab=eb('#about');
+ const mid=['#solution', '#why', '#games', '#promise', '#earn', '#results', '#company', '#backoffice', '#partners', '#trust'].map(eb),fin=eb('#vision'),ab=eb('#about');
  const C=[],add=(x,y,z)=>C.push({x,y,z:Math.max(0,Math.min(1,z))});
  /* 1. out of the distance into an orbit around the hero cards: the far half runs behind them, the near half in front */
  const rx=Math.min(s0.w*.98,W*.43),ry=Math.max(70,s0.h*.23),tilt=-.16;
@@ -1497,7 +1656,7 @@ function buildTrail0(){
  const run=[yIn,...mid.map(m=>m.y),yOut];let gx=g,sg=1;
  const waves=(a,b)=>{const n=Math.max(1,Math.round((b-a)/300));for(let j=1;j<=n;j++){const y=a+(b-a)*j/n;add(j===n?gx:gx+sg*A,y,j===n?0:.05+.05*Math.sin(y*.004));sg=-sg;}};
  const wrapBot=sel=>Math.max(...[...$$(sel+' .wrap')].map(w=>{const b=box(w);return b.y+b.h;}));
- const gaps=[['#about','#games'],['#backoffice','#company'],['#company','#partners']].map(([a,b])=>{const y0=wrapBot(a)+36,y1=eb(b).y-46;return y1-y0>160?[y0,y1]:null;}).filter(Boolean);
+ const gaps=[['#about', '#solution'], ['#solution', '#why'], ['#earn', '#results'], ['#backoffice', '#partners'], ['#trust', '#vision']].map(([a,b])=>{const y0=wrapBot(a)+36,y1=eb(b).y-46;return y1-y0>160?[y0,y1]:null;}).filter(Boolean);
  const side=[g];
  for(let i=1;i<run.length;i++){const a=run[i-1],b=run[i];if(b<=a){side[i]=gx;continue;}let cur=a;
   gaps.filter(([p,q])=>p>a+30&&q<b-30).forEach(([p,q])=>{waves(cur,p);const to=gx===g?gR:g;
@@ -1510,12 +1669,12 @@ function buildTrail0(){
  starK=kAtY(ys);
  CHS=[{k:starK,sec:ab.sec},...mid.map(mm=>({k:kAtY(mm.y),sec:mm.sec})),{k:kAtY(fin.y),sec:fin.sec}];
  /* where the line runs under a full-bleed scene it fades instead of floating on top */
- ZNS=[$('#features'),$('#company .cast')].filter(Boolean).map(el=>{const b=box(el);return [b.y,b.y+b.h];});
+ ZNS=[$('#features'),$('#company .grp')].filter(Boolean).map(el=>{const b=box(el);return [b.y,b.y+b.h];});
  buildRail(mr);lastLit=-2;lcur=-1;tKick();}
 function targetK(){if(!NS)return 0;const yT=scrollY+innerHeight*.58-(mainEl.getBoundingClientRect().top+scrollY);let lo=0,hi=NS;while(lo<hi){const m=(lo+hi+1)>>1;if(P[m].m<=yT)lo=m;else hi=m-1;}
  if(lo<NS){const a=P[lo],b=P[lo+1];if(b.m>a.m)return lo+Math.min(1,Math.max(0,(yT-a.m)/(b.m-a.m)));}return lo;}
 /* chapter rail on the right */
-function buildRail(mr){if(!rail)return;const secs=[['#top','Home'],['#about','Who we are'],['#games','Games'],['#features','Features'],['#backoffice','Back office'],['#company','About us'],['#partners','Partners'],['#vision','Our vision']];
+function buildRail(mr){if(!rail)return;const secs=[['#top', 'Home'], ['#about', 'Challenge'], ['#solution', 'Our answer'], ['#why', 'Why us'], ['#games', 'Games'], ['#features', 'Features'], ['#promise', 'Impressions'], ['#earn', 'How you earn'], ['#results', 'Performance'], ['#company', 'Vision'], ['#backoffice', 'Operators'], ['#partners', 'Partners'], ['#trust', 'Compliance'], ['#vision', 'Start here']];
  const H=mainEl.scrollHeight-innerHeight;RAIL=secs.map(([s,n],i)=>{const el=$(s),y=el.getBoundingClientRect().top-mr.top;return {el,y,n,i};});
  rail.innerHTML='<i class="rail-fill"></i>'+RAIL.map(r=>`<a href="#/home/${r.el.id==='top'?'':r.el.id}" style="top:${(Math.min(1,r.y/Math.max(1,H))*100).toFixed(2)}%"><span><b>${String(r.i+1).padStart(2,'0')}</b>${r.n}</span><i></i></a>`).join('');
  [...rail.querySelectorAll('a')].forEach((a,i)=>{RAIL[i].a=a;a.addEventListener('click',e=>{e.preventDefault();goTo(RAIL[i].i?RAIL[i].el:0);});});}
@@ -1568,7 +1727,7 @@ addEventListener('load',buildTrail);if(document.fonts)document.fonts.ready.then(
  $$('.hero,.cosmos,.gsx,#games,#company,.ghero,.lic,#flow').forEach(el=>io2.observe(el));
  const mo=new MutationObserver(()=>{const gh=$('.ghero');if(gh&&!gh._zz){gh._zz=1;io2.observe(gh);}});mo.observe($('#v-game'),{childList:true});})();
 /* menu state */
-const HOMESEC=['features','backoffice','company'];
+const HOMESEC=['why', 'features', 'earn', 'company'];
 function menuOn(view){let k=view==='home'?'home':view==='game'?'games':view;
  if(view==='home'){HOMESEC.forEach(id=>{const r=document.getElementById(id).getBoundingClientRect();if(r.top<innerHeight*.45&&r.bottom>innerHeight*.2)k=id;});}
  $$('#menu a').forEach(a=>a.classList.toggle('on',a.dataset.k===k));}
@@ -1578,7 +1737,7 @@ let VIEW='home';addEventListener('scroll',()=>{if(VIEW==='home'){words();menuOn(
 let lenis=null,lnR=0,lnFresh=true,lnIdle=0;const lnKick=()=>{if(lenis&&!lnR){lnFresh=true;lnIdle=0;lnR=requestAnimationFrame(lnLoop);}};
 function lnLoop(t){if(lnFresh){lenis.time=t;lnFresh=false;}lenis.raf(t);lnIdle=lenis.animate.isRunning?0:lnIdle+1;lnR=lnIdle>20?0:requestAnimationFrame(lnLoop);}
 if(window.Lenis&&!reduce){lenis=new Lenis({lerp:.09,smoothWheel:true});['wheel','touchstart','touchmove','keydown','pointerdown'].forEach(e=>addEventListener(e,lnKick,{passive:true}));lnKick();}
-const goTo=(y,instant)=>{if(lenis){lenis.scrollTo(y,{immediate:!!instant,duration:1.3});lnKick();}else scrollTo({top:typeof y==='number'?y:y.getBoundingClientRect().top+scrollY-80,behavior:instant?'auto':'smooth'});};
+const goTo=(y,instant)=>{if(lenis){lenis.resize();lenis.scrollTo(y,{immediate:!!instant,duration:1.3});lnKick();}else scrollTo({top:typeof y==='number'?y:y.getBoundingClientRect().top+scrollY-80,behavior:instant?'auto':'smooth'});};
 
 /* router: #/ , #/home/<section>, #/games, #/game/<id>, #/contact */
 function route(){const parts=(location.hash.replace(/^#\/?/,'')||'').split('/');let v=parts[0]||'home',sub=parts[1];
@@ -1604,7 +1763,7 @@ $('#form').addEventListener('submit',e=>{e.preventDefault();const ok=$('#fn').va
  b.addEventListener('click',e=>{if(!document.startViewTransition||reduce){apply();return;}const r=b.getBoundingClientRect(),x=r.left+r.width/2,y=r.top+r.height/2,R=Math.hypot(Math.max(x,innerWidth-x),Math.max(y,innerHeight-y));
   const t=document.startViewTransition(apply);t.ready.then(()=>H.animate({clipPath:[`circle(0px at ${x}px ${y}px)`,`circle(${R}px at ${x}px ${y}px)`]},{duration:650,easing:'cubic-bezier(.16,1,.3,1)',pseudoElement:'::view-transition-new(root)'})).catch(()=>{});});})();
 /* notes */
-const nt=$('#ntoggle');if(innerWidth<600){document.body.classList.add('nonotes');nt.textContent='Show notes';nt.setAttribute('aria-pressed','false');}
+const nt=$('#ntoggle');if(true){document.body.classList.add('nonotes');nt.textContent='Show notes';nt.setAttribute('aria-pressed','false');}
 nt.addEventListener('click',()=>{const off=document.body.classList.toggle('nonotes');nt.textContent=off?'Show notes':'Hide notes';nt.setAttribute('aria-pressed',String(!off));});
 }
 </script>
