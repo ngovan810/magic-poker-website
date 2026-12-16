@@ -1082,6 +1082,21 @@ body.measure .sin{transform:none!important;opacity:1!important}
 .mrow{display:flex;align-items:center;justify-content:center;gap:20px;margin-top:28px;flex-wrap:wrap}.mrow p{color:var(--mute);font-size:15px}.mrow p b{color:var(--mist)}
 .spin{min-width:170px;color:#2a0b00;background:linear-gradient(#FFE08A,#F5B82E 55%,#c98200);box-shadow:0 6px 0 #7d4c00,0 16px 34px rgba(245,184,46,.3)}.spin:hover{box-shadow:0 6px 0 #7d4c00,0 16px 44px rgba(245,184,46,.5)}.spin:active{transform:translateY(5px)!important;box-shadow:0 1px 0 #7d4c00}
 @media(max-width:640px){.mach{padding:12px;border-radius:24px}.mach .in2{grid-template-columns:1fr}.reel{padding:18px 10px 14px}.reel .dg{font-size:46px}.reel strong{margin-top:8px}}
+/* F hero: the three facts as slides */
+.hfs{margin-top:34px;max-width:420px}
+.hfs-s{display:grid;min-height:62px}
+.hfs-s p{grid-area:1/1;margin:0;opacity:0;translate:0 10px;transition:opacity .5s,translate .6s cubic-bezier(.16,1,.3,1);pointer-events:none}
+.hfs-s p.on{opacity:1;translate:0 0;pointer-events:auto}
+.hfs-s b{display:block;font-size:17px}.hfs-s span{display:block;font-size:14px;line-height:1.45;color:#d3c6e0;margin-top:4px}
+.hfs-d{display:flex;gap:8px;margin-top:14px}
+.hfs-d button{appearance:none;border:0;background:none;padding:10px 0;width:48px;cursor:pointer}
+.hfs-d i{display:block;height:3px;border-radius:3px;background:rgba(236,230,255,.25);overflow:hidden;position:relative}
+.hfs-d i::after{content:"";position:absolute;inset:0;background:linear-gradient(90deg,var(--hot),var(--hot2));transform:scaleX(0);transform-origin:left}
+.hfs-d .on i::after{transform:scaleX(1);transition:transform 4s linear}
+.hfs.hold .hfs-d .on i::after{transition:none}
+@media(max-width:640px){.hfs{margin-top:24px}.hfs-s b{font-size:15px}.hfs-s span{font-size:13px}}
+@media(prefers-reduced-motion:reduce){.hfs-s p{transition:none}.hfs-d .on i::after{transition:none}}
+.hero .lead{max-width:440px}
 </style>
 <script>try{if(localStorage.getItem('mpTheme')==='light')document.documentElement.dataset.theme='light';}catch(e){}</script>
 <script src="https://cdn.jsdelivr.net/npm/lenis@1.1.13/dist/lenis.min.js"></script>
@@ -1109,9 +1124,9 @@ body.measure .sin{transform:none!important;opacity:1!important}
     <div>
       <p class="kick rv">We reinvent the way poker is played.</p>
       <h1 class="rv" style="--d:.1s"><span class="h1a">Every hand</span><span class="h1b">is magic.</span></h1>
-      <p class="lead rv" style="--d:.2s">Magic Poker is a game studio for online casino operators. We take the cards players already know and build original games around them: Magic Cards that change a hand, bosses to beat and worlds to discover.</p>
+      <p class="lead rv" style="--d:.2s">Original poker games for online casino operators: familiar cards, unexpected magic.</p>
       <div class="row hcta rv" style="--d:.3s"><a class="btn b-main" href="#/contact">Become a partner</a><a class="btn b-line" href="https://kalpha-mp.wgwowgames.com/Game/BossDuel/" target="_blank" rel="noopener">Play the demo <span class="ar" aria-hidden="true"><svg viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round"><path d="M2 6h8M6.5 2.5 10 6l-3.5 3.5"/></svg></span></a></div>
-    <div class="hfacts rv" style="--d:.4s"><div><b>Original gameplay</b><span>New mechanics on cards everyone knows.</span></div><div><b>Distinct worlds</b><span>Each game has its own characters and story.</span></div><div><b>Premium production</b><span>Art, animation and sound made to impress.</span></div></div>
+    <div class="hfs rv" style="--d:.4s"><div class="hfs-s" aria-live="polite"><p class=on><b>Original gameplay</b><span>New mechanics on cards everyone knows.</span></p><p><b>Distinct worlds</b><span>Each game has its own characters and story.</span></p><p><b>Premium production</b><span>Art, animation and sound made to impress.</span></p></div><div class="hfs-d"><button type="button" aria-label="Original gameplay" aria-pressed="true" class=on><i></i></button><button type="button" aria-label="Distinct worlds" aria-pressed="false"><i></i></button><button type="button" aria-label="Premium production" aria-pressed="false"><i></i></button></div></div>
     </div>
     <div class="stagec rv" style="--d:.2s" id="stagec">
       <div class="hglow"></div>
@@ -1590,6 +1605,14 @@ function words(){const r=wd.getBoundingClientRect();const p=Math.min(1,Math.max(
  const spin=user=>{if(busy)return;n=(n+1)%SETS.length;busy=1;R.forEach((r,j)=>put(r,SETS[n][j],j));$('#mlive').textContent=SETS[n].map(d=>d[1]+': '+d[0]).join('. ');
   setTimeout(()=>{busy=0;M.classList.remove('win');M.offsetWidth;M.classList.add('win');if(user&&window.burst){const b=M.getBoundingClientRect();[.2,.5,.8].forEach(k=>burst(b.left+b.width*k,b.top+b.height*.4,16,1.2));}},reduce?0:2300);};
  $('.spin').addEventListener('click',()=>spin(true));const o=new IntersectionObserver(e=>{if(e[0].isIntersecting){o.disconnect();spin(false);}},{threshold:.5});o.observe(M);})();
+/* F hero: facts rotate every 4 s; pause while pointed at or focused */
+(function(){const w=$('.hfs');if(!w)return;const P=$$('.hfs-s p',w),B=$$('.hfs-d button',w);let k=0,t=0,hold=false;
+ const show=i=>{k=i;P.forEach((p,j)=>p.classList.toggle('on',j===i));B.forEach((b,j)=>{b.classList.remove('on');b.setAttribute('aria-pressed',String(j===i));});void w.offsetWidth;B[i].classList.add('on');};
+ const tick=()=>{clearTimeout(t);if(!hold&&!reduce)t=setTimeout(()=>{show((k+1)%P.length);tick();},4000);};
+ B.forEach((b,i)=>b.addEventListener('click',()=>{show(i);tick();}));
+ const h=v=>{hold=v;w.classList.toggle('hold',v);if(!v)show(k);tick();};
+ w.addEventListener('pointerenter',()=>h(true));w.addEventListener('pointerleave',()=>h(false));w.addEventListener('focusin',()=>h(true));w.addEventListener('focusout',()=>h(false));
+ tick();})();
 
 /* V3: curtain reveal needs an inner layer (a clipped element is never seen as on screen) */
 $$('.sec h2.rv,.hero h1.rv').forEach(h=>{if(!h.querySelector(':scope>.cur'))h.innerHTML=`<span class="cur">${h.innerHTML}</span>`;});
